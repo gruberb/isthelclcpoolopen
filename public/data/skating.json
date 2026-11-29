@@ -154,13 +154,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-11-28T05:04:05.504Z",
+  "lastUpdated": "2026-11-29T05:04:22.659Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 130,
     "publicEvents": 17,
-    "generatedAt": "2026-11-28T05:04:05.504Z",
+    "generatedAt": "2026-11-29T05:04:22.659Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }

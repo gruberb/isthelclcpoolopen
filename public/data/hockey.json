@@ -298,7 +298,7 @@
       "allDay": false
     },
     {
-      "id": "1b54a46b-ae00-4f74-b31d-c4520871b8ed__20261130T070000Z",
+      "id": "ff1ccdc0-1704-484b-b488-f50ffd8f440e",
       "title": "Mustangs Practice",
       "start": "2026-11-30T07:00:00.000",
       "end": "2026-11-30T08:00:00.000",
@@ -307,7 +307,7 @@
       "allDay": false
     },
     {
-      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261130T131500Z",
+      "id": "6970e369-e870-471f-9b62-d4d675f2e923",
       "title": "Silver Bullets Hockey",
       "start": "2026-11-30T13:15:00.000",
       "end": "2026-11-30T14:15:00.000",
@@ -658,13 +658,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-11-28T05:04:05.504Z",
+  "lastUpdated": "2026-11-29T05:04:22.659Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 130,
     "publicEvents": 73,
-    "generatedAt": "2026-11-28T05:04:05.504Z",
+    "generatedAt": "2026-11-29T05:04:22.659Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
