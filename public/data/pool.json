@@ -73,8 +73,8 @@
       "allDay": false
     },
     {
-      "id": "9438bc04-220e-4e72-80de-718fd4704dba__20261201T190000Z",
-      "title": "Recreational Swim - 4 Lanes, Play & Therapy Pools Open",
+      "id": "9083c069-5076-4fea-95a7-9b6ccf195a62",
+      "title": "Recreational Swim - 4 Lanes & Play Pool Open.Therapy Pool Temporarily Closed",
       "start": "2026-12-01T19:00:00.000",
       "end": "2026-12-01T21:00:00.000",
       "backgroundColor": "#0000FF",
@@ -721,7 +721,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-01T22:35:03.057Z",
+  "lastUpdated": "2026-12-01T23:33:24.848Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -729,7 +729,7 @@
       "end": "2026-12-10T03:59:00.000Z"
     },
     "eventCount": 80,
-    "generatedAt": "2026-12-01T22:35:03.057Z",
+    "generatedAt": "2026-12-01T23:33:24.848Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
