@@ -145,8 +145,8 @@
       "allDay": false
     },
     {
-      "id": "6e07eec2-16f1-4b03-8e54-39fcb46e8e79__20261203T144500Z",
-      "title": "Rive Sud / New Germany",
+      "id": "bbfb972d-5a56-4801-8e98-bc2b32b1c3b7",
+      "title": "Rive Sud Room 3 / New Germany Room 5",
       "start": "2026-12-03T14:45:00.000",
       "end": "2026-12-03T16:15:00.000",
       "backgroundColor": "#0000FF",
@@ -163,7 +163,7 @@
       "allDay": false
     },
     {
-      "id": "0a706320-8a61-4605-b39e-a1ebde9ed9ae__20261203T200000Z",
+      "id": "f72dc19c-d750-480b-b8ca-43780cd25b34",
       "title": "Mustangs Practice",
       "start": "2026-12-03T20:00:00.000",
       "end": "2026-12-03T21:30:00.000",
@@ -172,7 +172,7 @@
       "allDay": false
     },
     {
-      "id": "0832cf5b-36ab-4595-82fe-a7b2a6d3a43d__20261203T214500Z",
+      "id": "9feb155a-e8ef-4a6b-83d4-23a741b3b7fa",
       "title": "Belliveau Veinotte",
       "start": "2026-12-03T21:45:00.000",
       "end": "2026-12-03T22:45:00.000",
@@ -406,6 +406,15 @@
       "allDay": false
     },
     {
+      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-08T09:45:00.000",
+      "end": "2026-12-08T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
       "id": "cc3d7aa2-84ae-4636-8d73-e6c36e4e7cf9__20261208T094500Z",
       "title": "Parkview Education Centre",
       "start": "2026-12-08T09:45:00.000",
@@ -421,6 +430,15 @@
       "end": "2026-12-08T12:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "4fa546e1-2c73-4769-9010-ee96402202b1",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-08T11:15:00.000",
+      "end": "2026-12-08T12:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -523,12 +541,30 @@
       "allDay": false
     },
     {
+      "id": "dd207ce6-768c-4f85-8070-91cdfbb1973b",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-10T09:45:00.000",
+      "end": "2026-12-10T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
       "id": "e39b98c1-80e3-459f-b98e-2f9b76d5c841__20261210T111500Z",
       "title": "Parkview Education Centre",
       "start": "2026-12-10T11:15:00.000",
       "end": "2026-12-10T12:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "67b0aaf4-7570-4b77-908d-544accda3117",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-10T11:15:00.000",
+      "end": "2026-12-10T12:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -721,13 +757,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-01T05:06:05.317Z",
+  "lastUpdated": "2026-12-02T05:05:37.063Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 117,
-    "publicEvents": 80,
-    "generatedAt": "2026-12-01T05:06:05.317Z",
+    "totalEvents": 122,
+    "publicEvents": 84,
+    "generatedAt": "2026-12-02T05:05:37.063Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
