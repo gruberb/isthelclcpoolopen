@@ -415,7 +415,7 @@
       "allDay": false
     },
     {
-      "id": "cc3d7aa2-84ae-4636-8d73-e6c36e4e7cf9__20261208T094500Z",
+      "id": "45897400-061f-4e18-ae13-4e92050178a7",
       "title": "Parkview Education Centre",
       "start": "2026-12-08T09:45:00.000",
       "end": "2026-12-08T10:30:00.000",
@@ -424,7 +424,7 @@
       "allDay": false
     },
     {
-      "id": "e39b98c1-80e3-459f-b98e-2f9b76d5c841__20261208T111500Z",
+      "id": "9880ac2c-687c-4bdf-9886-de8aeb7c8437",
       "title": "Parkview Education Centre",
       "start": "2026-12-08T11:15:00.000",
       "end": "2026-12-08T12:00:00.000",
@@ -757,13 +757,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-02T05:05:37.063Z",
+  "lastUpdated": "2026-12-03T05:05:39.208Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 122,
+    "totalEvents": 123,
     "publicEvents": 84,
-    "generatedAt": "2026-12-02T05:05:37.063Z",
+    "generatedAt": "2026-12-03T05:05:39.208Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
