@@ -1,8 +1,8 @@
 {
   "data": [
     {
-      "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261204T063000Z",
-      "title": "Members Swim",
+      "id": "72c5068d-1bc2-4db6-a2d1-c5679a520ea3__20261204T063000Z",
+      "title": "Members Only Swim",
       "start": "2026-12-04T06:30:00.000",
       "end": "2026-12-04T07:30:00.000",
       "backgroundColor": "#0000FF",
@@ -145,8 +145,8 @@
       "allDay": false
     },
     {
-      "id": "428dc36f-b90d-40ec-89b2-0c5e0d1737e0",
-      "title": "Birthday Party",
+      "id": "c8779f69-7114-4d0f-9325-38d703475134",
+      "title": "Veronica Brown",
       "start": "2026-12-06T12:00:00.000",
       "end": "2026-12-06T13:00:00.000",
       "backgroundColor": "#00FF00",
@@ -154,8 +154,8 @@
       "allDay": false
     },
     {
-      "id": "c8779f69-7114-4d0f-9325-38d703475134",
-      "title": "Veronica Brown",
+      "id": "428dc36f-b90d-40ec-89b2-0c5e0d1737e0",
+      "title": "Birthday Party",
       "start": "2026-12-06T12:00:00.000",
       "end": "2026-12-06T13:00:00.000",
       "backgroundColor": "#00FF00",
@@ -190,8 +190,8 @@
       "allDay": false
     },
     {
-      "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261207T063000Z",
-      "title": "Members Swim",
+      "id": "d442a91d-5e2c-4f2b-a296-f0b4e5fa23e4__20261207T063000Z",
+      "title": "Members Only Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T06:30:00.000",
       "end": "2026-12-07T07:30:00.000",
       "backgroundColor": "#0000FF",
@@ -199,8 +199,8 @@
       "allDay": false
     },
     {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261207T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "id": "42041b3b-7029-43c7-9acb-217cf30b6f26",
+      "title": "Recreation Swim - 4 Lanes and Play Pool (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T07:30:00.000",
       "end": "2026-12-07T09:45:00.000",
       "backgroundColor": "#0000FF",
@@ -217,8 +217,8 @@
       "allDay": false
     },
     {
-      "id": "f1aedf16-603f-4a08-98a5-5aeb44fbea55__20261207T110000Z",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pool Open",
+      "id": "76b574e0-1a4f-438c-b5f4-92ce81c128ae",
+      "title": "Recreational Swim - 3 Lanes and Play Pool (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T11:00:00.000",
       "end": "2026-12-07T12:00:00.000",
       "backgroundColor": "#0000FF",
@@ -226,8 +226,8 @@
       "allDay": false
     },
     {
-      "id": "a447ae48-bd41-4a4f-a3f1-a4bdfa7a5cb4__20261207T120000Z",
-      "title": "Lane Swim Lap Pool / Parent n' Tot Play Pool",
+      "id": "a862356d-e8c4-4404-ba16-0aead0e5dfbc",
+      "title": "Lane Swim Lap Pool / Parent n' Tot Play Pool (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T12:00:00.000",
       "end": "2026-12-07T15:00:00.000",
       "backgroundColor": "#0000FF",
@@ -244,8 +244,8 @@
       "allDay": false
     },
     {
-      "id": "9086491f-c883-4697-ab79-bb7a88bb6fa5__20261207T160000Z",
-      "title": "Public Swim - No Lanes, All Pools Open",
+      "id": "8ba73932-4cb5-411c-a6b4-f4a10bfa8f72",
+      "title": "Public Swim - No Lanes, Play Pool (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T16:00:00.000",
       "end": "2026-12-07T17:00:00.000",
       "backgroundColor": "#0000FF",
@@ -262,8 +262,8 @@
       "allDay": false
     },
     {
-      "id": "c9dcb0d0-06ab-47f8-9e77-f7b81d703b84__20261207T180000Z",
-      "title": "Special Olympics using Lap Pool - Play & Therapy Pools Open",
+      "id": "603ac167-e9cc-4f0d-974c-63ca570c7d07",
+      "title": "Special Olympics using Lap Pool, Play Pool Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T18:00:00.000",
       "end": "2026-12-07T19:00:00.000",
       "backgroundColor": "#0000FF",
@@ -271,8 +271,8 @@
       "allDay": false
     },
     {
-      "id": "7bd5f0bd-8d25-484e-b136-ddfd3a5c2b70__20261207T190000Z",
-      "title": "Bridgewater Barracudas using 3 Lanes, Play & Therapy Open",
+      "id": "6110e1d7-188a-4b8f-b7b3-b45367d1c8ee",
+      "title": "Bridgewater Barracudas using 3 Lanes, Play Pool Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T19:00:00.000",
       "end": "2026-12-07T20:00:00.000",
       "backgroundColor": "#0000FF",
@@ -280,8 +280,8 @@
       "allDay": false
     },
     {
-      "id": "1221ac57-81df-45fc-8f72-082df1cf7c6f__20261207T200000Z",
-      "title": "Recreational Swim - 4 Lanes, Play & Therapy Pools Open",
+      "id": "34782388-f3c6-437e-aa09-23ba9b7c317b",
+      "title": "Recreational Swim - 4 Lanes and Play Pool Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T20:00:00.000",
       "end": "2026-12-07T21:00:00.000",
       "backgroundColor": "#0000FF",
@@ -290,7 +290,7 @@
     },
     {
       "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261208T063000Z",
-      "title": "Members Swim",
+      "title": "Members Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-08T06:30:00.000",
       "end": "2026-12-08T07:30:00.000",
       "backgroundColor": "#0000FF",
@@ -298,8 +298,8 @@
       "allDay": false
     },
     {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261208T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "id": "47b10628-8a6a-45ff-906e-34a191567746__20261208T073000Z",
+      "title": "Recreation Swim - 4 Lanes & Play Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-08T07:30:00.000",
       "end": "2026-12-08T09:45:00.000",
       "backgroundColor": "#0000FF",
@@ -370,8 +370,8 @@
       "allDay": false
     },
     {
-      "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261209T063000Z",
-      "title": "Members Swim",
+      "id": "d442a91d-5e2c-4f2b-a296-f0b4e5fa23e4__20261209T063000Z",
+      "title": "Members Only Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-09T06:30:00.000",
       "end": "2026-12-09T07:30:00.000",
       "backgroundColor": "#0000FF",
@@ -379,8 +379,8 @@
       "allDay": false
     },
     {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261209T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "id": "47b10628-8a6a-45ff-906e-34a191567746__20261209T073000Z",
+      "title": "Recreation Swim - 4 Lanes & Play Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-09T07:30:00.000",
       "end": "2026-12-09T09:45:00.000",
       "backgroundColor": "#0000FF",
@@ -461,7 +461,7 @@
     },
     {
       "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261210T063000Z",
-      "title": "Members Swim",
+      "title": "Members Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-10T06:30:00.000",
       "end": "2026-12-10T07:30:00.000",
       "backgroundColor": "#0000FF",
@@ -469,8 +469,8 @@
       "allDay": false
     },
     {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261210T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "id": "47b10628-8a6a-45ff-906e-34a191567746__20261210T073000Z",
+      "title": "Recreation Swim - 4 Lanes & Play Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-10T07:30:00.000",
       "end": "2026-12-10T09:45:00.000",
       "backgroundColor": "#0000FF",
@@ -551,7 +551,7 @@
     },
     {
       "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261211T063000Z",
-      "title": "Members Swim",
+      "title": "Members Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-11T06:30:00.000",
       "end": "2026-12-11T07:30:00.000",
       "backgroundColor": "#0000FF",
@@ -559,8 +559,8 @@
       "allDay": false
     },
     {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261211T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "id": "47b10628-8a6a-45ff-906e-34a191567746__20261211T073000Z",
+      "title": "Recreation Swim - 4 Lanes & Play Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-11T07:30:00.000",
       "end": "2026-12-11T09:45:00.000",
       "backgroundColor": "#0000FF",
@@ -667,7 +667,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-04T04:05:43.273Z",
+  "lastUpdated": "2026-12-04T21:04:51.393Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -675,7 +675,7 @@
       "end": "2026-12-13T03:59:00.000Z"
     },
     "eventCount": 74,
-    "generatedAt": "2026-12-04T04:05:43.273Z",
+    "generatedAt": "2026-12-04T21:04:51.393Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
