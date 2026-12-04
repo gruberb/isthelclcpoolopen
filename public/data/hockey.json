@@ -226,7 +226,7 @@
       "allDay": false
     },
     {
-      "id": "0f310fe2-d76f-400a-8c72-07405993fc42__20261205T083000Z",
+      "id": "945043ec-3cd6-4313-87e3-bedc960c737e",
       "title": "Western Riptide",
       "start": "2026-12-05T08:30:00.000",
       "end": "2026-12-05T09:30:00.000",
@@ -406,21 +406,21 @@
       "allDay": false
     },
     {
-      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
-      "title": "Parkview Education Centre - PE Skate",
-      "start": "2026-12-08T09:45:00.000",
-      "end": "2026-12-08T10:30:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "45897400-061f-4e18-ae13-4e92050178a7",
       "title": "Parkview Education Centre",
       "start": "2026-12-08T09:45:00.000",
       "end": "2026-12-08T10:30:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-08T09:45:00.000",
+      "end": "2026-12-08T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -757,13 +757,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-03T05:05:39.208Z",
+  "lastUpdated": "2026-12-04T05:04:32.205Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 123,
     "publicEvents": 84,
-    "generatedAt": "2026-12-03T05:05:39.208Z",
+    "generatedAt": "2026-12-04T05:04:32.205Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
