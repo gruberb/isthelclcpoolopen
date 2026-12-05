@@ -1,78 +1,6 @@
 {
   "data": [
     {
-      "id": "72c5068d-1bc2-4db6-a2d1-c5679a520ea3__20261204T063000Z",
-      "title": "Members Only Swim",
-      "start": "2026-12-04T06:30:00.000",
-      "end": "2026-12-04T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261204T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
-      "start": "2026-12-04T07:30:00.000",
-      "end": "2026-12-04T09:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "d02bc39a-d7aa-482a-8dd7-6d3a5f9ddbeb__20261204T100000Z",
-      "title": "Aquafit - All Other Pools Closed to Public",
-      "start": "2026-12-04T10:00:00.000",
-      "end": "2026-12-04T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f1aedf16-603f-4a08-98a5-5aeb44fbea55__20261204T110000Z",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pool Open",
-      "start": "2026-12-04T11:00:00.000",
-      "end": "2026-12-04T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "3b9e14bb-e82e-4ac5-84ac-11c0a6c52475__20261204T120000Z",
-      "title": "Lane Swim Lap Pool / Parent & Tot Play Pool",
-      "start": "2026-12-04T12:00:00.000",
-      "end": "2026-12-04T14:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4e81c18a-b260-4ed5-a23e-ea6a8b708c75__20261204T140000Z",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-04T14:00:00.000",
-      "end": "2026-12-04T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "c05e09ab-d733-4eea-b44d-379055a53632__20261204T160000Z",
-      "title": "Staff Inservice - All Pools Closed to Public",
-      "start": "2026-12-04T16:00:00.000",
-      "end": "2026-12-04T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f40b5f15-73c1-4f7c-88a2-0ff1b8376a1e__20261204T170000Z",
-      "title": "Public Swim - No Lanes, All Pools Open",
-      "start": "2026-12-04T17:00:00.000",
-      "end": "2026-12-04T20:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "63835fda-d3e3-4c2c-ad23-8394b2e2a615__20261205T090000Z",
       "title": "Members Swim",
       "start": "2026-12-05T09:00:00.000",
@@ -674,17 +602,71 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "2b5420b4-679c-4856-9f5a-575c8b8bb0fe",
+      "title": "Member's Swim (Therapy Pool Closed for Maintenance)",
+      "start": "2026-12-13T10:00:00.000",
+      "end": "2026-12-13T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "70d909e3-e822-4052-a108-f1813d841ad2",
+      "title": "Drop-In Water Polo (Therapy Pool Closed for Maintenance)",
+      "start": "2026-12-13T11:00:00.000",
+      "end": "2026-12-13T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "434edb78-cd3e-44f4-9e6f-8aba6dee359a",
+      "title": "Krystal Anne CLattenburg",
+      "start": "2026-12-13T12:00:00.000",
+      "end": "2026-12-13T13:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "b5e2bdba-2af1-41f8-8b61-bca9cc6675b3",
+      "title": "Public Swim - No Lanes (Therapy Pool Closed for Maintenance)",
+      "start": "2026-12-13T13:00:00.000",
+      "end": "2026-12-13T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d7fcda0d-d144-4ac6-ae66-21533b0938e8",
+      "title": "Lane Swim Lap Pool / Parent & Tot Play Pool (Therapy Pool Closed for Maintenance)",
+      "start": "2026-12-13T16:00:00.000",
+      "end": "2026-12-13T18:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "a0963411-b21b-42c9-abb0-07f8a336bcb8",
+      "title": "Bridgewater Barracudas (Therapy Pool Closed for Maintenance)",
+      "start": "2026-12-13T18:00:00.000",
+      "end": "2026-12-13T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-04T21:32:30.723Z",
+  "lastUpdated": "2026-12-05T04:06:08.469Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-04T04:00:00.000Z",
-      "end": "2026-12-13T03:59:00.000Z"
+      "start": "2026-12-05T04:00:00.000Z",
+      "end": "2026-12-14T03:59:00.000Z"
     },
-    "eventCount": 75,
-    "generatedAt": "2026-12-04T21:32:30.723Z",
+    "eventCount": 73,
+    "generatedAt": "2026-12-05T04:06:08.469Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
