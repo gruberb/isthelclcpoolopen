@@ -289,10 +289,19 @@
       "allDay": false
     },
     {
-      "id": "a71196d0-7604-48c8-9c4e-5155f04c8140__20261206T074500Z",
+      "id": "b214fc75-1599-4dd6-aa35-43f669f963db",
       "title": "Northfield Capitals",
       "start": "2026-12-06T07:45:00.000",
       "end": "2026-12-06T09:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "322376e5-299a-42ea-befd-ca524be6fca9",
+      "title": "Sticks n' Pucks",
+      "start": "2026-12-06T09:15:00.000",
+      "end": "2026-12-06T10:15:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -307,15 +316,6 @@
       "allDay": false
     },
     {
-      "id": "4ba694e0-f7f7-4ea8-9482-beae6b544453",
-      "title": "SSMHA",
-      "start": "2026-12-06T14:00:00.000",
-      "end": "2026-12-06T15:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "9daca9d9-eb5c-4dc0-bdbf-39f5392f69f0",
       "title": "South Shore ICE Storm",
       "start": "2026-12-06T15:45:00.000",
@@ -325,7 +325,7 @@
       "allDay": false
     },
     {
-      "id": "feb02fa6-2942-44bb-9852-7b7d3fd03183__20261206T175000Z",
+      "id": "f1fecfab-e638-44c5-a47a-64143b3ba5f7",
       "title": "SSMHA",
       "start": "2026-12-06T17:50:00.000",
       "end": "2026-12-06T19:15:00.000",
@@ -334,7 +334,7 @@
       "allDay": false
     },
     {
-      "id": "e6d193ad-6d1c-4609-82a8-3564466a27ec__20261206T193000Z",
+      "id": "4f7cf6ad-a25e-4e6a-a164-4dc3916b5398",
       "title": "Bella Dental Sharks",
       "start": "2026-12-06T19:30:00.000",
       "end": "2026-12-06T20:30:00.000",
@@ -343,7 +343,7 @@
       "allDay": false
     },
     {
-      "id": "10b92976-0f91-418b-bbcb-9baf03bcd5df__20261206T204500Z",
+      "id": "1f332972-66ff-469a-a24e-799186df5163",
       "title": "Reliable Towing",
       "start": "2026-12-06T20:45:00.000",
       "end": "2026-12-06T21:45:00.000",
@@ -352,7 +352,7 @@
       "allDay": false
     },
     {
-      "id": "08f99991-5f73-4a0a-82f4-041eb97b4a6e__20261206T220000Z",
+      "id": "89d607bd-79da-4b97-b125-5ff9c973cc00",
       "title": "South Shore Pickup Hockey",
       "start": "2026-12-06T22:00:00.000",
       "end": "2026-12-06T23:00:00.000",
@@ -424,21 +424,21 @@
       "allDay": false
     },
     {
-      "id": "9880ac2c-687c-4bdf-9886-de8aeb7c8437",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-08T11:15:00.000",
-      "end": "2026-12-08T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "4fa546e1-2c73-4769-9010-ee96402202b1",
       "title": "Parkview Education Centre - PE Skate",
       "start": "2026-12-08T11:15:00.000",
       "end": "2026-12-08T12:00:00.000",
       "backgroundColor": "#00FF00",
       "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "9880ac2c-687c-4bdf-9886-de8aeb7c8437",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-08T11:15:00.000",
+      "end": "2026-12-08T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
       "allDay": false
     },
     {
@@ -532,7 +532,7 @@
       "allDay": false
     },
     {
-      "id": "cc3d7aa2-84ae-4636-8d73-e6c36e4e7cf9__20261210T094500Z",
+      "id": "5188cb76-2812-43c0-b128-421978b64193",
       "title": "Parkview Education Centre",
       "start": "2026-12-10T09:45:00.000",
       "end": "2026-12-10T10:30:00.000",
@@ -550,21 +550,21 @@
       "allDay": false
     },
     {
-      "id": "e39b98c1-80e3-459f-b98e-2f9b76d5c841__20261210T111500Z",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-10T11:15:00.000",
-      "end": "2026-12-10T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "67b0aaf4-7570-4b77-908d-544accda3117",
       "title": "Parkview Education Centre - PE Skate",
       "start": "2026-12-10T11:15:00.000",
       "end": "2026-12-10T12:00:00.000",
       "backgroundColor": "#00FF00",
       "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "6422daca-664f-4793-ba4a-6ea19029e8f6",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-10T11:15:00.000",
+      "end": "2026-12-10T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
       "allDay": false
     },
     {
@@ -757,13 +757,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-04T05:04:32.205Z",
+  "lastUpdated": "2026-12-05T05:04:18.050Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 123,
+    "totalEvents": 124,
     "publicEvents": 84,
-    "generatedAt": "2026-12-04T05:04:32.205Z",
+    "generatedAt": "2026-12-05T05:04:18.050Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
