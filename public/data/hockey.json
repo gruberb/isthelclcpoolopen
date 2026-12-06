@@ -254,7 +254,7 @@
     },
     {
       "id": "4b2ab462-02e3-487a-b3c6-4d5bdb6bbc0a",
-      "title": "Mustangs Game vs. Rush",
+      "title": "Mustangs Game vs.Sydney Rush",
       "start": "2026-12-05T16:00:00.000",
       "end": "2026-12-05T19:15:00.000",
       "backgroundColor": "#0000FF",
@@ -308,7 +308,7 @@
     },
     {
       "id": "9c0bf695-72e3-416c-b4e5-e961d991dd15",
-      "title": "Mustangs Game vs. Rush",
+      "title": "Mustangs Game vs. Sydney Rush",
       "start": "2026-12-06T10:30:00.000",
       "end": "2026-12-06T13:45:00.000",
       "backgroundColor": "#0000FF",
@@ -361,7 +361,7 @@
       "allDay": false
     },
     {
-      "id": "1b54a46b-ae00-4f74-b31d-c4520871b8ed__20261207T070000Z",
+      "id": "795a0675-a999-4057-8a32-567f5e7e61fc",
       "title": "Mustangs Practice",
       "start": "2026-12-07T07:00:00.000",
       "end": "2026-12-07T08:00:00.000",
@@ -370,7 +370,7 @@
       "allDay": false
     },
     {
-      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261207T131500Z",
+      "id": "a41a6190-6490-466c-adb1-ced26a90a297",
       "title": "Silver Bullets Hockey",
       "start": "2026-12-07T13:15:00.000",
       "end": "2026-12-07T14:15:00.000",
@@ -379,7 +379,7 @@
       "allDay": false
     },
     {
-      "id": "52238160-3656-40b2-a85e-221c229afe00__20261207T193000Z",
+      "id": "62d59e14-0e74-4177-ad82-1109038c510a",
       "title": "SSMHA",
       "start": "2026-12-07T19:30:00.000",
       "end": "2026-12-07T21:30:00.000",
@@ -388,7 +388,7 @@
       "allDay": false
     },
     {
-      "id": "1a105fd0-62fd-42ba-841f-98a68a56c4be__20261207T214500Z",
+      "id": "c69eff89-9da6-42bc-9118-eb4f46a2d580",
       "title": "Rusty Blades",
       "start": "2026-12-07T21:45:00.000",
       "end": "2026-12-07T22:45:00.000",
@@ -406,15 +406,6 @@
       "allDay": false
     },
     {
-      "id": "45897400-061f-4e18-ae13-4e92050178a7",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-08T09:45:00.000",
-      "end": "2026-12-08T10:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
       "title": "Parkview Education Centre - PE Skate",
       "start": "2026-12-08T09:45:00.000",
@@ -424,12 +415,12 @@
       "allDay": false
     },
     {
-      "id": "4fa546e1-2c73-4769-9010-ee96402202b1",
-      "title": "Parkview Education Centre - PE Skate",
-      "start": "2026-12-08T11:15:00.000",
-      "end": "2026-12-08T12:00:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
+      "id": "45897400-061f-4e18-ae13-4e92050178a7",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-08T09:45:00.000",
+      "end": "2026-12-08T10:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
       "allDay": false
     },
     {
@@ -439,6 +430,15 @@
       "end": "2026-12-08T12:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "4fa546e1-2c73-4769-9010-ee96402202b1",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-08T11:15:00.000",
+      "end": "2026-12-08T12:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -532,21 +532,21 @@
       "allDay": false
     },
     {
-      "id": "5188cb76-2812-43c0-b128-421978b64193",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-10T09:45:00.000",
-      "end": "2026-12-10T10:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "dd207ce6-768c-4f85-8070-91cdfbb1973b",
       "title": "Parkview Education Centre - PE Skate",
       "start": "2026-12-10T09:45:00.000",
       "end": "2026-12-10T10:30:00.000",
       "backgroundColor": "#00FF00",
       "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "5188cb76-2812-43c0-b128-421978b64193",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-10T09:45:00.000",
+      "end": "2026-12-10T10:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
       "allDay": false
     },
     {
@@ -757,13 +757,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-05T05:04:18.050Z",
+  "lastUpdated": "2026-12-06T05:04:10.465Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 124,
     "publicEvents": 84,
-    "generatedAt": "2026-12-05T05:04:18.050Z",
+    "generatedAt": "2026-12-06T05:04:10.465Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
