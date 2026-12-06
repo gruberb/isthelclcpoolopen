@@ -1,60 +1,6 @@
 {
   "data": [
     {
-      "id": "63835fda-d3e3-4c2c-ad23-8394b2e2a615__20261205T090000Z",
-      "title": "Members Swim",
-      "start": "2026-12-05T09:00:00.000",
-      "end": "2026-12-05T10:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ab5c01d8-d9eb-43ed-a472-ebda06f7714b__20261205T100000Z",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-05T10:00:00.000",
-      "end": "2026-12-05T12:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7b0813e9-9b24-48a2-a1f9-3de2b5ca4d79__20261205T123000Z",
-      "title": "Lane Swim",
-      "start": "2026-12-05T12:30:00.000",
-      "end": "2026-12-05T14:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "50154d21-a627-432b-960e-4ae1268bc76c__20261205T140000Z",
-      "title": "Public Swim - No Lanes, All Pools Open",
-      "start": "2026-12-05T14:00:00.000",
-      "end": "2026-12-05T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "6b01795d-4f46-424d-89fc-f9c7bb44bb4b",
-      "title": "Birthday Party",
-      "start": "2026-12-05T14:00:00.000",
-      "end": "2026-12-05T15:00:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
-      "id": "54ec6738-8ec7-42d7-9a23-c600f912510d__20261205T160000Z",
-      "title": "MODL / LCLC Women's Only Swim",
-      "start": "2026-12-05T16:00:00.000",
-      "end": "2026-12-05T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "141dc992-33ca-469f-9832-cec100e60576__20261206T100000Z",
       "title": "Member's Swim",
       "start": "2026-12-06T10:00:00.000",
@@ -656,17 +602,116 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "549aa115-b874-43f4-86f7-ec8b5a73d537__20261214T063000Z",
+      "title": "Members Only Swim",
+      "start": "2026-12-14T06:30:00.000",
+      "end": "2026-12-14T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261214T073000Z",
+      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "start": "2026-12-14T07:30:00.000",
+      "end": "2026-12-14T09:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d02bc39a-d7aa-482a-8dd7-6d3a5f9ddbeb__20261214T100000Z",
+      "title": "Aquafit - All Other Pools Closed to Public",
+      "start": "2026-12-14T10:00:00.000",
+      "end": "2026-12-14T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "f1aedf16-603f-4a08-98a5-5aeb44fbea55__20261214T110000Z",
+      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pool Open",
+      "start": "2026-12-14T11:00:00.000",
+      "end": "2026-12-14T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "a447ae48-bd41-4a4f-a3f1-a4bdfa7a5cb4__20261214T120000Z",
+      "title": "Lane Swim Lap Pool / Parent n' Tot Play Pool",
+      "start": "2026-12-14T12:00:00.000",
+      "end": "2026-12-14T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261214T150000Z",
+      "title": "Closed for Maintenance",
+      "start": "2026-12-14T15:00:00.000",
+      "end": "2026-12-14T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "9086491f-c883-4697-ab79-bb7a88bb6fa5__20261214T160000Z",
+      "title": "Public Swim - No Lanes, All Pools Open",
+      "start": "2026-12-14T16:00:00.000",
+      "end": "2026-12-14T17:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "94a1f7b9-6017-41d1-8c95-8667a119c7a2__20261214T170000Z",
+      "title": "Aqua Tabata - All Other Pools Closed to Public",
+      "start": "2026-12-14T17:00:00.000",
+      "end": "2026-12-14T17:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "c9dcb0d0-06ab-47f8-9e77-f7b81d703b84__20261214T180000Z",
+      "title": "Special Olympics using Lap Pool - Play & Therapy Pools Open",
+      "start": "2026-12-14T18:00:00.000",
+      "end": "2026-12-14T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "7bd5f0bd-8d25-484e-b136-ddfd3a5c2b70__20261214T190000Z",
+      "title": "Bridgewater Barracudas using 3 Lanes, Play & Therapy Open",
+      "start": "2026-12-14T19:00:00.000",
+      "end": "2026-12-14T20:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "1221ac57-81df-45fc-8f72-082df1cf7c6f__20261214T200000Z",
+      "title": "Recreational Swim - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-14T20:00:00.000",
+      "end": "2026-12-14T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-05T04:06:08.469Z",
+  "lastUpdated": "2026-12-06T04:06:22.945Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-05T04:00:00.000Z",
-      "end": "2026-12-14T03:59:00.000Z"
+      "start": "2026-12-06T04:00:00.000Z",
+      "end": "2026-12-15T03:59:00.000Z"
     },
-    "eventCount": 73,
-    "generatedAt": "2026-12-05T04:06:08.469Z",
+    "eventCount": 78,
+    "generatedAt": "2026-12-06T04:06:22.945Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
