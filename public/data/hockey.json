@@ -1,366 +1,6 @@
 {
   "data": [
     {
-      "id": "ff1ccdc0-1704-484b-b488-f50ffd8f440e",
-      "title": "Mustangs Practice",
-      "start": "2026-11-30T07:00:00.000",
-      "end": "2026-11-30T08:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "6970e369-e870-471f-9b62-d4d675f2e923",
-      "title": "Silver Bullets Hockey",
-      "start": "2026-11-30T13:15:00.000",
-      "end": "2026-11-30T14:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "52238160-3656-40b2-a85e-221c229afe00__20261130T193000Z",
-      "title": "SSMHA",
-      "start": "2026-11-30T19:30:00.000",
-      "end": "2026-11-30T21:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "28132f6c-a3b6-42ca-bc1f-2382b767cd99__20261201T070000Z",
-      "title": "PVEC Boys Hockey Practice",
-      "start": "2026-12-01T07:00:00.000",
-      "end": "2026-12-01T08:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "962cfbd0-9b2e-47ec-abcd-5dd0cecf0f20__20261201T131500Z",
-      "title": "55+ Shinny",
-      "start": "2026-12-01T13:15:00.000",
-      "end": "2026-12-01T14:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "3432b6d8-e198-4cdb-9b3a-3933eae50daa",
-      "title": "SSMHA",
-      "start": "2026-12-01T16:25:00.000",
-      "end": "2026-12-01T17:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "02d31f5d-a979-4694-b4a0-58404aea0aa3",
-      "title": "Western Riptide",
-      "start": "2026-12-01T17:30:00.000",
-      "end": "2026-12-01T18:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "23ebafba-e370-4907-890f-2637c9d648cc",
-      "title": "Western Riptide",
-      "start": "2026-12-01T18:45:00.000",
-      "end": "2026-12-01T19:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "585410ab-13bd-4f5f-b54a-997221dd9ec0",
-      "title": "Mustangs Practice",
-      "start": "2026-12-01T20:00:00.000",
-      "end": "2026-12-01T21:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "a3a2e632-86bd-463d-bd1a-555771fd57b8",
-      "title": "OCR Hockey",
-      "start": "2026-12-01T21:45:00.000",
-      "end": "2026-12-01T22:35:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "0c33626e-14bc-4aab-86ca-00c7bc07cad0",
-      "title": "PVEC Girls Hockey Practice",
-      "start": "2026-12-02T07:00:00.000",
-      "end": "2026-12-02T08:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "9bc5806e-e5be-4007-a4e5-faeeebca59e0",
-      "title": "Silver Bullets Hockey",
-      "start": "2026-12-02T13:15:00.000",
-      "end": "2026-12-02T14:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "031906bc-2543-44a2-816e-9aa912ac811e",
-      "title": "Hebbville Academy - Jr High Hockey",
-      "start": "2026-12-02T15:00:00.000",
-      "end": "2026-12-02T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "64ecb59d-cdf9-4350-8827-63223591c392",
-      "title": "SSMHA",
-      "start": "2026-12-02T16:30:00.000",
-      "end": "2026-12-02T21:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f01b336a-c6a6-40a2-9b68-a5ff25562ff5",
-      "title": "Bridgewater Blues",
-      "start": "2026-12-02T21:45:00.000",
-      "end": "2026-12-02T22:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "9057cdae-3a98-4c35-a1c0-d5fafc76ef2a__20261203T070000Z",
-      "title": "PVEC Boys Practice",
-      "start": "2026-12-03T07:00:00.000",
-      "end": "2026-12-03T08:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "bbfb972d-5a56-4801-8e98-bc2b32b1c3b7",
-      "title": "Rive Sud Room 3 / New Germany Room 5",
-      "start": "2026-12-03T14:45:00.000",
-      "end": "2026-12-03T16:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "fba625ff-db9e-4f6a-8cd4-08bdacd9e2ba",
-      "title": "SSMHA",
-      "start": "2026-12-03T16:30:00.000",
-      "end": "2026-12-03T19:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f72dc19c-d750-480b-b8ca-43780cd25b34",
-      "title": "Mustangs Practice",
-      "start": "2026-12-03T20:00:00.000",
-      "end": "2026-12-03T21:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "9feb155a-e8ef-4a6b-83d4-23a741b3b7fa",
-      "title": "Belliveau Veinotte",
-      "start": "2026-12-03T21:45:00.000",
-      "end": "2026-12-03T22:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "b11c3877-e249-41b7-af75-5a68b7f93909",
-      "title": "Sticks n' Pucks",
-      "start": "2026-12-04T09:30:00.000",
-      "end": "2026-12-04T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "91fd5f10-8783-4695-af3f-fc8a7f92f7be",
-      "title": "Silver Bullets",
-      "start": "2026-12-04T13:15:00.000",
-      "end": "2026-12-04T14:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "b0fb19cf-a2ba-4d81-b01a-4a3a3ffbeea0",
-      "title": "PVEC Girls Hockey",
-      "start": "2026-12-04T18:30:00.000",
-      "end": "2026-12-04T20:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "690c7b58-5ec3-49d7-a4c2-232f8176654b",
-      "title": "PVEC Boys Game",
-      "start": "2026-12-04T20:00:00.000",
-      "end": "2026-12-04T22:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "db6b385b-5843-4b3c-b5ef-d3208fbd8300",
-      "title": "South Shore Hockey League",
-      "start": "2026-12-04T22:45:00.000",
-      "end": "2026-12-04T23:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "945043ec-3cd6-4313-87e3-bedc960c737e",
-      "title": "Western Riptide",
-      "start": "2026-12-05T08:30:00.000",
-      "end": "2026-12-05T09:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "e65ba5e6-5e7e-45e5-989c-1df227fce71f",
-      "title": "SSMHA",
-      "start": "2026-12-05T09:45:00.000",
-      "end": "2026-12-05T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "917bd3cf-2e78-44fe-b796-902892866ef4",
-      "title": "SSMHA",
-      "start": "2026-12-05T13:30:00.000",
-      "end": "2026-12-05T15:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4b2ab462-02e3-487a-b3c6-4d5bdb6bbc0a",
-      "title": "Mustangs Game vs.Sydney Rush",
-      "start": "2026-12-05T16:00:00.000",
-      "end": "2026-12-05T19:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "0c3d3d2b-5586-4514-a2c4-ef323bd875d2",
-      "title": "Lumberjacks Game vs. Windsor",
-      "start": "2026-12-05T19:30:00.000",
-      "end": "2026-12-05T22:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "18fc94e2-a76b-4bc4-9b2c-a1fa43700394",
-      "title": "South Shore Hockey League",
-      "start": "2026-12-05T22:30:00.000",
-      "end": "2026-12-05T23:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "8966effb-bbe4-4d92-a115-fc5d54bb7638",
-      "title": "South Shore Hockey League",
-      "start": "2026-12-05T23:45:00.000",
-      "end": "2026-12-06T00:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "b214fc75-1599-4dd6-aa35-43f669f963db",
-      "title": "Northfield Capitals",
-      "start": "2026-12-06T07:45:00.000",
-      "end": "2026-12-06T09:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "322376e5-299a-42ea-befd-ca524be6fca9",
-      "title": "Sticks n' Pucks",
-      "start": "2026-12-06T09:15:00.000",
-      "end": "2026-12-06T10:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "9c0bf695-72e3-416c-b4e5-e961d991dd15",
-      "title": "Mustangs Game vs. Sydney Rush",
-      "start": "2026-12-06T10:30:00.000",
-      "end": "2026-12-06T13:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "9daca9d9-eb5c-4dc0-bdbf-39f5392f69f0",
-      "title": "South Shore ICE Storm",
-      "start": "2026-12-06T15:45:00.000",
-      "end": "2026-12-06T17:35:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f1fecfab-e638-44c5-a47a-64143b3ba5f7",
-      "title": "SSMHA",
-      "start": "2026-12-06T17:50:00.000",
-      "end": "2026-12-06T19:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4f7cf6ad-a25e-4e6a-a164-4dc3916b5398",
-      "title": "Bella Dental Sharks",
-      "start": "2026-12-06T19:30:00.000",
-      "end": "2026-12-06T20:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "1f332972-66ff-469a-a24e-799186df5163",
-      "title": "Reliable Towing",
-      "start": "2026-12-06T20:45:00.000",
-      "end": "2026-12-06T21:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "89d607bd-79da-4b97-b125-5ff9c973cc00",
-      "title": "South Shore Pickup Hockey",
-      "start": "2026-12-06T22:00:00.000",
-      "end": "2026-12-06T23:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "795a0675-a999-4057-8a32-567f5e7e61fc",
       "title": "Mustangs Practice",
       "start": "2026-12-07T07:00:00.000",
@@ -406,15 +46,6 @@
       "allDay": false
     },
     {
-      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
-      "title": "Parkview Education Centre - PE Skate",
-      "start": "2026-12-08T09:45:00.000",
-      "end": "2026-12-08T10:30:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "45897400-061f-4e18-ae13-4e92050178a7",
       "title": "Parkview Education Centre",
       "start": "2026-12-08T09:45:00.000",
@@ -424,12 +55,12 @@
       "allDay": false
     },
     {
-      "id": "9880ac2c-687c-4bdf-9886-de8aeb7c8437",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-08T11:15:00.000",
-      "end": "2026-12-08T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
+      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-08T09:45:00.000",
+      "end": "2026-12-08T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -442,6 +73,15 @@
       "allDay": false
     },
     {
+      "id": "9880ac2c-687c-4bdf-9886-de8aeb7c8437",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-08T11:15:00.000",
+      "end": "2026-12-08T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "962cfbd0-9b2e-47ec-abcd-5dd0cecf0f20__20261208T131500Z",
       "title": "55+ Shinny",
       "start": "2026-12-08T13:15:00.000",
@@ -451,7 +91,7 @@
       "allDay": false
     },
     {
-      "id": "70cbcea9-7879-41ba-8618-62aff066f464__20261208T162500Z",
+      "id": "9a225603-e73d-4033-ae13-4cbb2606b215",
       "title": "SSMHA",
       "start": "2026-12-08T16:25:00.000",
       "end": "2026-12-08T17:15:00.000",
@@ -460,7 +100,7 @@
       "allDay": false
     },
     {
-      "id": "cc859fae-f9a4-4a52-bf86-42f43bcee7a3__20261208T173000Z",
+      "id": "6ebca377-543e-4519-9fed-d144f50efc44",
       "title": "Western Riptide",
       "start": "2026-12-08T17:30:00.000",
       "end": "2026-12-08T18:30:00.000",
@@ -469,7 +109,7 @@
       "allDay": false
     },
     {
-      "id": "40733ad6-e463-4e01-ae18-ecd585b294f0__20261208T184500Z",
+      "id": "d749ba9b-de57-453b-af2d-c8c5fd9917c6",
       "title": "Western Riptide",
       "start": "2026-12-08T18:45:00.000",
       "end": "2026-12-08T19:45:00.000",
@@ -478,7 +118,7 @@
       "allDay": false
     },
     {
-      "id": "0a706320-8a61-4605-b39e-a1ebde9ed9ae__20261208T200000Z",
+      "id": "75cb18a0-f377-44ff-83c4-8773cb349455",
       "title": "Mustangs Practice",
       "start": "2026-12-08T20:00:00.000",
       "end": "2026-12-08T21:30:00.000",
@@ -487,7 +127,7 @@
       "allDay": false
     },
     {
-      "id": "123420a3-e9b1-437a-9fdc-1a3fc5602c84__20261208T214500Z",
+      "id": "5e8581a9-3e9d-436c-b690-08c88ddb5622",
       "title": "OCR Hockey",
       "start": "2026-12-08T21:45:00.000",
       "end": "2026-12-08T22:35:00.000",
@@ -532,21 +172,21 @@
       "allDay": false
     },
     {
-      "id": "dd207ce6-768c-4f85-8070-91cdfbb1973b",
-      "title": "Parkview Education Centre - PE Skate",
-      "start": "2026-12-10T09:45:00.000",
-      "end": "2026-12-10T10:30:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "5188cb76-2812-43c0-b128-421978b64193",
       "title": "Parkview Education Centre",
       "start": "2026-12-10T09:45:00.000",
       "end": "2026-12-10T10:30:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "dd207ce6-768c-4f85-8070-91cdfbb1973b",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-10T09:45:00.000",
+      "end": "2026-12-10T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -755,15 +395,348 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "1b54a46b-ae00-4f74-b31d-c4520871b8ed__20261214T070000Z",
+      "title": "Mustangs Practice",
+      "start": "2026-12-14T07:00:00.000",
+      "end": "2026-12-14T08:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261214T131500Z",
+      "title": "Silver Bullets Hockey",
+      "start": "2026-12-14T13:15:00.000",
+      "end": "2026-12-14T14:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "52238160-3656-40b2-a85e-221c229afe00__20261214T193000Z",
+      "title": "SSMHA",
+      "start": "2026-12-14T19:30:00.000",
+      "end": "2026-12-14T21:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "28132f6c-a3b6-42ca-bc1f-2382b767cd99__20261215T070000Z",
+      "title": "PVEC Boys Hockey Practice",
+      "start": "2026-12-15T07:00:00.000",
+      "end": "2026-12-15T08:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "962cfbd0-9b2e-47ec-abcd-5dd0cecf0f20__20261215T131500Z",
+      "title": "55+ Shinny",
+      "start": "2026-12-15T13:15:00.000",
+      "end": "2026-12-15T14:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "70cbcea9-7879-41ba-8618-62aff066f464__20261215T162500Z",
+      "title": "SSMHA",
+      "start": "2026-12-15T16:25:00.000",
+      "end": "2026-12-15T17:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "cc859fae-f9a4-4a52-bf86-42f43bcee7a3__20261215T173000Z",
+      "title": "Western Riptide",
+      "start": "2026-12-15T17:30:00.000",
+      "end": "2026-12-15T18:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "40733ad6-e463-4e01-ae18-ecd585b294f0__20261215T184500Z",
+      "title": "Western Riptide",
+      "start": "2026-12-15T18:45:00.000",
+      "end": "2026-12-15T19:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "0a706320-8a61-4605-b39e-a1ebde9ed9ae__20261215T200000Z",
+      "title": "Mustangs Practice",
+      "start": "2026-12-15T20:00:00.000",
+      "end": "2026-12-15T21:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "123420a3-e9b1-437a-9fdc-1a3fc5602c84__20261215T214500Z",
+      "title": "OCR Hockey",
+      "start": "2026-12-15T21:45:00.000",
+      "end": "2026-12-15T22:35:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "1a3ab639-16cd-4dd1-a2f1-e1f8c536867f__20261216T070000Z",
+      "title": "PVEC Girls Hockey Practice",
+      "start": "2026-12-16T07:00:00.000",
+      "end": "2026-12-16T08:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261216T131500Z",
+      "title": "Silver Bullets Hockey",
+      "start": "2026-12-16T13:15:00.000",
+      "end": "2026-12-16T14:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "c5838f2c-33b5-4fd4-82f8-2c6cf52fe730",
+      "title": "Bridgewater Jr. High School",
+      "start": "2026-12-16T15:00:00.000",
+      "end": "2026-12-16T16:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "f484c195-934a-48f6-bda3-8e7fc5917047",
+      "title": "SSMHA",
+      "start": "2026-12-16T16:30:00.000",
+      "end": "2026-12-16T21:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d57cbfc4-1668-4acc-bff9-5339a7de7fac__20261216T214500Z",
+      "title": "Bridgewater Blues",
+      "start": "2026-12-16T21:45:00.000",
+      "end": "2026-12-16T22:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "9057cdae-3a98-4c35-a1c0-d5fafc76ef2a__20261217T070000Z",
+      "title": "PVEC Boys Practice",
+      "start": "2026-12-17T07:00:00.000",
+      "end": "2026-12-17T08:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "47c00ba3-8f66-4997-9eaa-0318ec4378f3",
+      "title": "Bridgewater Junior High - Grade 6 Skate",
+      "start": "2026-12-17T09:30:00.000",
+      "end": "2026-12-17T11:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "832f61dc-3865-4844-842e-d08b05d8be87",
+      "title": "Mustangs Practice",
+      "start": "2026-12-17T16:30:00.000",
+      "end": "2026-12-17T18:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "726da48b-3cfa-401a-a025-d0196646a3e0",
+      "title": "Bayview Community School",
+      "start": "2026-12-18T09:00:00.000",
+      "end": "2026-12-18T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261218T131500Z",
+      "title": "Silver Bullets Hockey",
+      "start": "2026-12-18T13:15:00.000",
+      "end": "2026-12-18T14:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d05bd1d6-4f0c-4507-890e-8bd094e593d4",
+      "title": "PVEC Boys Hockey Game",
+      "start": "2026-12-18T20:00:00.000",
+      "end": "2026-12-18T22:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "947a0e9e-bf0a-4aa3-860c-ae59ceb6f241",
+      "title": "South Shore Hockey League",
+      "start": "2026-12-18T22:45:00.000",
+      "end": "2026-12-18T23:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "0f310fe2-d76f-400a-8c72-07405993fc42__20261219T083000Z",
+      "title": "Western Riptide",
+      "start": "2026-12-19T08:30:00.000",
+      "end": "2026-12-19T09:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "df3f006c-ac05-4f7b-b87a-68eecc902748__20261219T094500Z",
+      "title": "SSMHA",
+      "start": "2026-12-19T09:45:00.000",
+      "end": "2026-12-19T15:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "fc81dc4d-b57c-4fbf-8e6a-e9c89f6b0890__20261219T160000Z",
+      "title": "Western Riptide",
+      "start": "2026-12-19T16:00:00.000",
+      "end": "2026-12-19T17:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d7eb6dc3-8b00-46a9-9e28-475ab7823a10",
+      "title": "Mustangs Game vs. Halifax Macs",
+      "start": "2026-12-19T18:30:00.000",
+      "end": "2026-12-19T21:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "b520ce8f-412d-4eab-9743-5b36d68459c8",
+      "title": "South Shore Hockey League",
+      "start": "2026-12-19T21:45:00.000",
+      "end": "2026-12-19T22:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "1daea67f-3260-40da-abea-e9c0f5460e48",
+      "title": "South Shore Hockey League",
+      "start": "2026-12-19T23:00:00.000",
+      "end": "2026-12-20T00:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "a71196d0-7604-48c8-9c4e-5155f04c8140__20261220T074500Z",
+      "title": "Northfield Capitals",
+      "start": "2026-12-20T07:45:00.000",
+      "end": "2026-12-20T09:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "b5058ba0-41f4-4cdc-85c7-a5163d62235d__20261220T091500Z",
+      "title": "Western Riptide",
+      "start": "2026-12-20T09:15:00.000",
+      "end": "2026-12-20T10:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ca39ef0e-5bf2-4035-96c8-9c38824abe56",
+      "title": "SSMHA",
+      "start": "2026-12-20T11:00:00.000",
+      "end": "2026-12-20T12:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ee13be56-4799-4348-bd5f-54fa8b3e9f79",
+      "title": "Mustangs Game vs. Hunters",
+      "start": "2026-12-20T12:30:00.000",
+      "end": "2026-12-20T15:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "c89963fe-d775-48c7-b0ca-7bc2fc3625be",
+      "title": "South Shore ICE Storm",
+      "start": "2026-12-20T16:45:00.000",
+      "end": "2026-12-20T17:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "feb02fa6-2942-44bb-9852-7b7d3fd03183__20261220T175000Z",
+      "title": "SSMHA",
+      "start": "2026-12-20T17:50:00.000",
+      "end": "2026-12-20T19:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "e6d193ad-6d1c-4609-82a8-3564466a27ec__20261220T193000Z",
+      "title": "Bella Dental Sharks",
+      "start": "2026-12-20T19:30:00.000",
+      "end": "2026-12-20T20:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "10b92976-0f91-418b-bbcb-9baf03bcd5df__20261220T204500Z",
+      "title": "Reliable Towing",
+      "start": "2026-12-20T20:45:00.000",
+      "end": "2026-12-20T21:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "08f99991-5f73-4a0a-82f4-041eb97b4a6e__20261220T220000Z",
+      "title": "South Shore Pickup Hockey",
+      "start": "2026-12-20T22:00:00.000",
+      "end": "2026-12-20T23:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-06T05:04:10.465Z",
+  "lastUpdated": "2026-12-07T05:04:57.024Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 124,
-    "publicEvents": 84,
-    "generatedAt": "2026-12-06T05:04:10.465Z",
+    "totalEvents": 116,
+    "publicEvents": 81,
+    "generatedAt": "2026-12-07T05:04:57.024Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
