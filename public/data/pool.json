@@ -10,7 +10,7 @@
       "allDay": false
     },
     {
-      "id": "d442a91d-5e2c-4f2b-a296-f0b4e5fa23e4__20261207T063000Z",
+      "id": "88d5443b-2454-46ea-8d34-7dbe503d23f6",
       "title": "Members Only Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T06:30:00.000",
       "end": "2026-12-07T07:30:00.000",
@@ -20,7 +20,7 @@
     },
     {
       "id": "42041b3b-7029-43c7-9acb-217cf30b6f26",
-      "title": "Recreation Swim - 4 Lanes and Play Pool (Therapy Pool Closed for Maintenance)",
+      "title": "Recreation Swim - 4 Lanes and Play Pool (Therapy & Play Pools Closed)",
       "start": "2026-12-07T07:30:00.000",
       "end": "2026-12-07T09:45:00.000",
       "backgroundColor": "#0000FF",
@@ -38,7 +38,7 @@
     },
     {
       "id": "76b574e0-1a4f-438c-b5f4-92ce81c128ae",
-      "title": "Recreational Swim - 3 Lanes and Play Pool (Therapy Pool Closed for Maintenance)",
+      "title": "Recreational Swim - 3 Lanes ( Play & Therapy Pool Closed for Maintenance)",
       "start": "2026-12-07T11:00:00.000",
       "end": "2026-12-07T12:00:00.000",
       "backgroundColor": "#0000FF",
@@ -721,7 +721,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-07T04:07:12.838Z",
+  "lastUpdated": "2026-12-07T11:33:00.259Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -729,7 +729,7 @@
       "end": "2026-12-16T03:59:00.000Z"
     },
     "eventCount": 80,
-    "generatedAt": "2026-12-07T04:07:12.838Z",
+    "generatedAt": "2026-12-07T11:33:00.259Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
