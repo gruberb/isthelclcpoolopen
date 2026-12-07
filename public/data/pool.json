@@ -83,7 +83,7 @@
     },
     {
       "id": "603ac167-e9cc-4f0d-974c-63ca570c7d07",
-      "title": "Special Olympics using Lap Pool, Play Pool Open (Therapy Pool Closed for Maintenance)",
+      "title": "Special Olympics using Lap Pool, Play & Therapy Pools Closed",
       "start": "2026-12-07T18:00:00.000",
       "end": "2026-12-07T19:00:00.000",
       "backgroundColor": "#0000FF",
@@ -92,7 +92,7 @@
     },
     {
       "id": "6110e1d7-188a-4b8f-b7b3-b45367d1c8ee",
-      "title": "Bridgewater Barracudas using 3 Lanes, Play Pool Open (Therapy Pool Closed for Maintenance)",
+      "title": "Bridgewater Barracudas using 3 Lanes, Play & Therapy Pools Closed",
       "start": "2026-12-07T19:00:00.000",
       "end": "2026-12-07T20:00:00.000",
       "backgroundColor": "#0000FF",
@@ -101,7 +101,7 @@
     },
     {
       "id": "34782388-f3c6-437e-aa09-23ba9b7c317b",
-      "title": "Recreational Swim - 4 Lanes and Play Pool Open (Therapy Pool Closed for Maintenance)",
+      "title": "Recreational Swim - 4 Lanes , Play & Therapy Pools Closed",
       "start": "2026-12-07T20:00:00.000",
       "end": "2026-12-07T21:00:00.000",
       "backgroundColor": "#0000FF",
@@ -721,7 +721,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-07T17:05:01.365Z",
+  "lastUpdated": "2026-12-07T17:32:53.469Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -729,7 +729,7 @@
       "end": "2026-12-16T03:59:00.000Z"
     },
     "eventCount": 80,
-    "generatedAt": "2026-12-07T17:05:01.365Z",
+    "generatedAt": "2026-12-07T17:32:53.469Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
