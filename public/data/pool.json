@@ -47,7 +47,7 @@
     },
     {
       "id": "a862356d-e8c4-4404-ba16-0aead0e5dfbc",
-      "title": "Lane Swim Lap Pool / Parent n' Tot Play Pool (Therapy Pool Closed for Maintenance)",
+      "title": "Lane Swim Lap Pool / Play & Therapy Poosl Closed",
       "start": "2026-12-07T12:00:00.000",
       "end": "2026-12-07T15:00:00.000",
       "backgroundColor": "#0000FF",
@@ -65,7 +65,7 @@
     },
     {
       "id": "8ba73932-4cb5-411c-a6b4-f4a10bfa8f72",
-      "title": "Public Swim - No Lanes, Play Pool (Therapy Pool Closed for Maintenance)",
+      "title": "Public Swim - No Lanes, Play Pool & Therapy Pool Closed",
       "start": "2026-12-07T16:00:00.000",
       "end": "2026-12-07T17:00:00.000",
       "backgroundColor": "#0000FF",
@@ -721,7 +721,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-07T11:33:00.259Z",
+  "lastUpdated": "2026-12-07T17:05:01.365Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -729,7 +729,7 @@
       "end": "2026-12-16T03:59:00.000Z"
     },
     "eventCount": 80,
-    "generatedAt": "2026-12-07T11:33:00.259Z",
+    "generatedAt": "2026-12-07T17:05:01.365Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
