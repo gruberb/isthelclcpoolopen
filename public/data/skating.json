@@ -10,7 +10,7 @@
       "allDay": false
     },
     {
-      "id": "3ece08e3-ec06-4d7b-b4f1-f3e9458afb50__20261209T103000Z",
+      "id": "98e0cd48-9af1-477c-b59a-c67c44db28e3",
       "title": "Public Skate",
       "start": "2026-12-09T10:30:00.000",
       "end": "2026-12-09T11:45:00.000",
@@ -19,7 +19,7 @@
       "allDay": false
     },
     {
-      "id": "cb3b217d-b6a0-4d86-ad60-b343682de17d__20261209T120000Z",
+      "id": "47229135-dbdc-4e0a-bdab-c3e570894f99",
       "title": "Adult Skate",
       "start": "2026-12-09T12:00:00.000",
       "end": "2026-12-09T13:00:00.000",
@@ -127,13 +127,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-07T05:04:57.024Z",
+  "lastUpdated": "2026-12-08T05:04:19.006Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 116,
     "publicEvents": 14,
-    "generatedAt": "2026-12-07T05:04:57.024Z",
+    "generatedAt": "2026-12-08T05:04:19.006Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
