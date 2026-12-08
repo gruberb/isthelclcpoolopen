@@ -1,114 +1,6 @@
 {
   "data": [
     {
-      "id": "79151090-7433-4892-9bba-cff9499b4e25",
-      "title": "Therapy Pool Closed for Maintenance",
-      "start": "2026-12-07T05:00:00.000",
-      "end": "2026-12-13T21:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "88d5443b-2454-46ea-8d34-7dbe503d23f6",
-      "title": "Members Only Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-07T06:30:00.000",
-      "end": "2026-12-07T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "42041b3b-7029-43c7-9acb-217cf30b6f26",
-      "title": "Recreation Swim - 4 Lanes and Play Pool (Therapy & Play Pools Closed)",
-      "start": "2026-12-07T07:30:00.000",
-      "end": "2026-12-07T09:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ac6f2285-fbc2-46e5-abc1-811f373eb36b",
-      "title": "Aquafit - All Other Pools Closed to Public (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-07T10:00:00.000",
-      "end": "2026-12-07T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "76b574e0-1a4f-438c-b5f4-92ce81c128ae",
-      "title": "Recreational Swim - 3 Lanes ( Play & Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-07T11:00:00.000",
-      "end": "2026-12-07T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "a862356d-e8c4-4404-ba16-0aead0e5dfbc",
-      "title": "Lane Swim Lap Pool / Play & Therapy Poosl Closed",
-      "start": "2026-12-07T12:00:00.000",
-      "end": "2026-12-07T15:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261207T150000Z",
-      "title": "Closed for Maintenance",
-      "start": "2026-12-07T15:00:00.000",
-      "end": "2026-12-07T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "8ba73932-4cb5-411c-a6b4-f4a10bfa8f72",
-      "title": "Public Swim - No Lanes, Play Pool & Therapy Pool Closed",
-      "start": "2026-12-07T16:00:00.000",
-      "end": "2026-12-07T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "94a1f7b9-6017-41d1-8c95-8667a119c7a2__20261207T170000Z",
-      "title": "Aqua Tabata - All Other Pools Closed to Public",
-      "start": "2026-12-07T17:00:00.000",
-      "end": "2026-12-07T17:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "603ac167-e9cc-4f0d-974c-63ca570c7d07",
-      "title": "Special Olympics using Lap Pool, Play & Therapy Pools Closed",
-      "start": "2026-12-07T18:00:00.000",
-      "end": "2026-12-07T19:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "6110e1d7-188a-4b8f-b7b3-b45367d1c8ee",
-      "title": "Bridgewater Barracudas using 3 Lanes, Play & Therapy Pools Closed",
-      "start": "2026-12-07T19:00:00.000",
-      "end": "2026-12-07T20:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "34782388-f3c6-437e-aa09-23ba9b7c317b",
-      "title": "Recreational Swim - 4 Lanes , Play & Therapy Pools Closed",
-      "start": "2026-12-07T20:00:00.000",
-      "end": "2026-12-07T21:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261208T063000Z",
       "title": "Members Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-08T06:30:00.000",
@@ -719,17 +611,98 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "549aa115-b874-43f4-86f7-ec8b5a73d537__20261216T063000Z",
+      "title": "Members Only Swim",
+      "start": "2026-12-16T06:30:00.000",
+      "end": "2026-12-16T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261216T073000Z",
+      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "start": "2026-12-16T07:30:00.000",
+      "end": "2026-12-16T09:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d02bc39a-d7aa-482a-8dd7-6d3a5f9ddbeb__20261216T100000Z",
+      "title": "Aquafit - All Other Pools Closed to Public",
+      "start": "2026-12-16T10:00:00.000",
+      "end": "2026-12-16T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "f1aedf16-603f-4a08-98a5-5aeb44fbea55__20261216T110000Z",
+      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pool Open",
+      "start": "2026-12-16T11:00:00.000",
+      "end": "2026-12-16T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "9296110b-3905-4eb8-aa31-c7529cb0e13d__20261216T120000Z",
+      "title": "Lane Swim Lap Pool / Parent & Tot Play Pool",
+      "start": "2026-12-16T12:00:00.000",
+      "end": "2026-12-16T14:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "b3c212e3-6ac4-46d4-9b8f-17488908b6f2__20261216T140000Z",
+      "title": "Senior Swim",
+      "start": "2026-12-16T14:00:00.000",
+      "end": "2026-12-16T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261216T150000Z",
+      "title": "Closed for Maintenance",
+      "start": "2026-12-16T15:00:00.000",
+      "end": "2026-12-16T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "404d3e10-28f3-4cc1-914b-77a02f832b4c__20261216T190000Z",
+      "title": "Aquafit - All Other Pools Closed to Public",
+      "start": "2026-12-16T19:00:00.000",
+      "end": "2026-12-16T20:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "dcfab253-d595-4452-8591-e35331de5825__20261216T200000Z",
+      "title": "Members Swim",
+      "start": "2026-12-16T20:00:00.000",
+      "end": "2026-12-16T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-07T17:32:53.469Z",
+  "lastUpdated": "2026-12-08T04:06:35.966Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-07T04:00:00.000Z",
-      "end": "2026-12-16T03:59:00.000Z"
+      "start": "2026-12-08T04:00:00.000Z",
+      "end": "2026-12-17T03:59:00.000Z"
     },
-    "eventCount": 80,
-    "generatedAt": "2026-12-07T17:32:53.469Z",
+    "eventCount": 77,
+    "generatedAt": "2026-12-08T04:06:35.966Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
