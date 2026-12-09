@@ -190,15 +190,6 @@
       "allDay": false
     },
     {
-      "id": "67b0aaf4-7570-4b77-908d-544accda3117",
-      "title": "Parkview Education Centre - PE Skate",
-      "start": "2026-12-10T11:15:00.000",
-      "end": "2026-12-10T12:00:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "6422daca-664f-4793-ba4a-6ea19029e8f6",
       "title": "Parkview Education Centre",
       "start": "2026-12-10T11:15:00.000",
@@ -208,7 +199,16 @@
       "allDay": false
     },
     {
-      "id": "6e07eec2-16f1-4b03-8e54-39fcb46e8e79__20261210T144500Z",
+      "id": "67b0aaf4-7570-4b77-908d-544accda3117",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-10T11:15:00.000",
+      "end": "2026-12-10T12:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "2b00f838-b7c5-49e6-b4ea-386e915ca468",
       "title": "Rive Sud / New Germany",
       "start": "2026-12-10T14:45:00.000",
       "end": "2026-12-10T16:15:00.000",
@@ -226,7 +226,7 @@
       "allDay": false
     },
     {
-      "id": "0a706320-8a61-4605-b39e-a1ebde9ed9ae__20261210T200000Z",
+      "id": "aa00d33c-7a1c-45e2-be2d-bacc3d0c300b",
       "title": "Mustangs Practice",
       "start": "2026-12-10T20:00:00.000",
       "end": "2026-12-10T21:30:00.000",
@@ -271,7 +271,7 @@
       "allDay": false
     },
     {
-      "id": "0f310fe2-d76f-400a-8c72-07405993fc42__20261212T083000Z",
+      "id": "c11c3b09-7c75-4059-8eba-6fdf8b1a0da2",
       "title": "Western Riptide",
       "start": "2026-12-12T08:30:00.000",
       "end": "2026-12-12T09:30:00.000",
@@ -289,10 +289,10 @@
       "allDay": false
     },
     {
-      "id": "fc81dc4d-b57c-4fbf-8e6a-e9c89f6b0890__20261212T160000Z",
+      "id": "24724e93-5389-4a50-8a34-38458feaf059",
       "title": "Western Riptide",
-      "start": "2026-12-12T16:00:00.000",
-      "end": "2026-12-12T17:30:00.000",
+      "start": "2026-12-12T15:15:00.000",
+      "end": "2026-12-12T16:45:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -334,7 +334,7 @@
       "allDay": false
     },
     {
-      "id": "b5058ba0-41f4-4cdc-85c7-a5163d62235d__20261213T091500Z",
+      "id": "f45bfff5-dab4-448f-8aea-a86bf872f762",
       "title": "Western Riptide",
       "start": "2026-12-13T09:15:00.000",
       "end": "2026-12-13T10:45:00.000",
@@ -730,13 +730,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-08T05:04:19.006Z",
+  "lastUpdated": "2026-12-09T05:05:13.957Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 116,
+    "totalEvents": 117,
     "publicEvents": 81,
-    "generatedAt": "2026-12-08T05:04:19.006Z",
+    "generatedAt": "2026-12-09T05:05:13.957Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
