@@ -1,87 +1,6 @@
 {
   "data": [
     {
-      "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261208T063000Z",
-      "title": "Members Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T06:30:00.000",
-      "end": "2026-12-08T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "47b10628-8a6a-45ff-906e-34a191567746__20261208T073000Z",
-      "title": "Recreation Swim - 4 Lanes & Play Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T07:30:00.000",
-      "end": "2026-12-08T09:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "3c25ed8c-a088-4316-aa72-e52ef3a49c85",
-      "title": "Aqua Walking/Jogging - All Other Pools Closed to the Public (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T10:00:00.000",
-      "end": "2026-12-08T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "78027060-5b24-4dcd-b9d9-9ccee033d677",
-      "title": "Recreational Swim - 3 Lane & Play Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T11:00:00.000",
-      "end": "2026-12-08T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "519283e6-f3f8-4137-a78b-d935ec0ca80e",
-      "title": "Aqua Tabata using Lap Pool, All Other Pools Closed to Public (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T12:05:00.000",
-      "end": "2026-12-08T12:50:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7a0a7802-8956-4c02-94ea-b333b121c3ba",
-      "title": "Lane Swim / Parent & Tot (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T13:00:00.000",
-      "end": "2026-12-08T15:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261208T150000Z",
-      "title": "Closed for Maintenance",
-      "start": "2026-12-08T15:00:00.000",
-      "end": "2026-12-08T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "e681c889-2bf2-4e98-b7b9-0d7f2a25a15f",
-      "title": "Recreational Swim - 3 Lanes and Play Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T16:00:00.000",
-      "end": "2026-12-08T19:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4b96e625-acd8-4eee-b5e3-ff39546d56bf",
-      "title": "Recreational Swim - 4 Lanes and Play Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-08T19:00:00.000",
-      "end": "2026-12-08T21:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "d442a91d-5e2c-4f2b-a296-f0b4e5fa23e4__20261209T063000Z",
       "title": "Members Only Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-09T06:30:00.000",
@@ -692,17 +611,98 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "549aa115-b874-43f4-86f7-ec8b5a73d537__20261217T063000Z",
+      "title": "Members Only Swim",
+      "start": "2026-12-17T06:30:00.000",
+      "end": "2026-12-17T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261217T073000Z",
+      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
+      "start": "2026-12-17T07:30:00.000",
+      "end": "2026-12-17T09:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "266fe3f3-aad5-4379-8a3b-96e70daa9c45__20261217T100000Z",
+      "title": "Aqua Tabata - All Other Pools Closed to the Public",
+      "start": "2026-12-17T10:00:00.000",
+      "end": "2026-12-17T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "f1aedf16-603f-4a08-98a5-5aeb44fbea55__20261217T110000Z",
+      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pool Open",
+      "start": "2026-12-17T11:00:00.000",
+      "end": "2026-12-17T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "c4d7a107-b756-47db-bc20-bf28dea3a572__20261217T120500Z",
+      "title": "Aqua Tabata using Lap Pool - All Other Pools Closed to Public",
+      "start": "2026-12-17T12:05:00.000",
+      "end": "2026-12-17T12:50:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "a2a51898-cf97-417d-8289-659dd82643ff__20261217T130000Z",
+      "title": "Lane Swim / Parent & Tot",
+      "start": "2026-12-17T13:00:00.000",
+      "end": "2026-12-17T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261217T150000Z",
+      "title": "Closed for Maintenance",
+      "start": "2026-12-17T15:00:00.000",
+      "end": "2026-12-17T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ac4cce4a-5391-4826-ac89-9653300a8092",
+      "title": "Public Swim",
+      "start": "2026-12-17T16:00:00.000",
+      "end": "2026-12-17T18:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d7fb3dde-0833-4e85-aba4-185196dbcdc3",
+      "title": "Busy",
+      "start": "2026-12-17T18:30:00.000",
+      "end": "2026-12-17T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-08T04:06:35.966Z",
+  "lastUpdated": "2026-12-09T04:07:48.460Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-08T04:00:00.000Z",
-      "end": "2026-12-17T03:59:00.000Z"
+      "start": "2026-12-09T04:00:00.000Z",
+      "end": "2026-12-18T03:59:00.000Z"
     },
     "eventCount": 77,
-    "generatedAt": "2026-12-08T04:06:35.966Z",
+    "generatedAt": "2026-12-09T04:07:48.460Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
