@@ -46,21 +46,21 @@
       "allDay": false
     },
     {
-      "id": "45897400-061f-4e18-ae13-4e92050178a7",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-08T09:45:00.000",
-      "end": "2026-12-08T10:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
       "title": "Parkview Education Centre - PE Skate",
       "start": "2026-12-08T09:45:00.000",
       "end": "2026-12-08T10:30:00.000",
       "backgroundColor": "#00FF00",
       "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "45897400-061f-4e18-ae13-4e92050178a7",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-08T09:45:00.000",
+      "end": "2026-12-08T10:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
       "allDay": false
     },
     {
@@ -190,21 +190,21 @@
       "allDay": false
     },
     {
-      "id": "6422daca-664f-4793-ba4a-6ea19029e8f6",
-      "title": "Parkview Education Centre",
-      "start": "2026-12-10T11:15:00.000",
-      "end": "2026-12-10T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "67b0aaf4-7570-4b77-908d-544accda3117",
       "title": "Parkview Education Centre - PE Skate",
       "start": "2026-12-10T11:15:00.000",
       "end": "2026-12-10T12:00:00.000",
       "backgroundColor": "#00FF00",
       "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "6422daca-664f-4793-ba4a-6ea19029e8f6",
+      "title": "Parkview Education Centre",
+      "start": "2026-12-10T11:15:00.000",
+      "end": "2026-12-10T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
       "allDay": false
     },
     {
@@ -235,10 +235,10 @@
       "allDay": false
     },
     {
-      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261211T131500Z",
+      "id": "19f29fbb-514d-40b4-b36a-29dc58265fe4",
       "title": "Silver Bullets Hockey",
-      "start": "2026-12-11T13:15:00.000",
-      "end": "2026-12-11T14:15:00.000",
+      "start": "2026-12-11T13:45:00.000",
+      "end": "2026-12-11T14:45:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -730,13 +730,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-09T05:05:13.957Z",
+  "lastUpdated": "2026-12-10T05:05:33.208Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 117,
     "publicEvents": 81,
-    "generatedAt": "2026-12-09T05:05:13.957Z",
+    "generatedAt": "2026-12-10T05:05:33.208Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
