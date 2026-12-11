@@ -94,7 +94,7 @@
       "id": "feedd830-a824-4748-af56-bf6a1d36f153",
       "title": "Recreational Swim - 3 Lanes and Play Pool Open (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-12T10:00:00.000",
-      "end": "2026-12-12T12:30:00.000",
+      "end": "2026-12-12T13:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -640,7 +640,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-11T04:08:12.902Z",
+  "lastUpdated": "2026-12-11T15:05:51.433Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -648,7 +648,7 @@
       "end": "2026-12-20T03:59:00.000Z"
     },
     "eventCount": 71,
-    "generatedAt": "2026-12-11T04:08:12.902Z",
+    "generatedAt": "2026-12-11T15:05:51.433Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
