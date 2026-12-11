@@ -1,96 +1,6 @@
 {
   "data": [
     {
-      "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261210T063000Z",
-      "title": "Members Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T06:30:00.000",
-      "end": "2026-12-10T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "47b10628-8a6a-45ff-906e-34a191567746__20261210T073000Z",
-      "title": "Recreation Swim - 4 Lanes & Play Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T07:30:00.000",
-      "end": "2026-12-10T09:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "fa1ce8da-ef10-407b-81fc-5b544bc36fc3",
-      "title": "Aqua Tabata - All Other Pools Closed to the Public (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T10:00:00.000",
-      "end": "2026-12-10T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "53958224-1023-4096-91b3-8c2ef1123b78",
-      "title": "Recreational Swim - 3 Lane & Play Pool Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T11:00:00.000",
-      "end": "2026-12-10T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "dcab4bc7-e8ea-4f7f-8d8b-511eb9390b05",
-      "title": "Aqua Tabata using Lap Pool - All Other Pools Closed to Public (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T12:05:00.000",
-      "end": "2026-12-10T12:50:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "8b5bfd6b-683d-466f-a781-7b9bfeb24e45",
-      "title": "Lane Swim / Parent & Tot (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T13:00:00.000",
-      "end": "2026-12-10T15:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261210T150000Z",
-      "title": "Closed for Maintenance",
-      "start": "2026-12-10T15:00:00.000",
-      "end": "2026-12-10T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7768b907-47fb-46af-b881-cf58cabba126",
-      "title": "Lessons and Lanes - 2 Lanes Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T16:00:00.000",
-      "end": "2026-12-10T19:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "2ad6c74b-1716-46b6-a946-473b67aee292",
-      "title": "Bridgewater Barracudas (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T19:00:00.000",
-      "end": "2026-12-10T20:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "c8312f12-4013-4347-b06e-fff97ff46048",
-      "title": "Lane Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-10T20:00:00.000",
-      "end": "2026-12-10T21:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "933b40ef-ad0c-4101-9dee-20140bd35e01__20261211T063000Z",
       "title": "Members Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-11T06:30:00.000",
@@ -683,17 +593,62 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "63835fda-d3e3-4c2c-ad23-8394b2e2a615__20261219T090000Z",
+      "title": "Members Swim",
+      "start": "2026-12-19T09:00:00.000",
+      "end": "2026-12-19T10:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ab5c01d8-d9eb-43ed-a472-ebda06f7714b__20261219T100000Z",
+      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-19T10:00:00.000",
+      "end": "2026-12-19T12:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "7b0813e9-9b24-48a2-a1f9-3de2b5ca4d79__20261219T123000Z",
+      "title": "Lane Swim",
+      "start": "2026-12-19T12:30:00.000",
+      "end": "2026-12-19T14:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "50154d21-a627-432b-960e-4ae1268bc76c__20261219T140000Z",
+      "title": "Public Swim - No Lanes, All Pools Open",
+      "start": "2026-12-19T14:00:00.000",
+      "end": "2026-12-19T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "54ec6738-8ec7-42d7-9a23-c600f912510d__20261219T160000Z",
+      "title": "MODL / LCLC Women's Only Swim",
+      "start": "2026-12-19T16:00:00.000",
+      "end": "2026-12-19T17:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-10T04:07:50.869Z",
+  "lastUpdated": "2026-12-11T04:08:12.902Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-10T04:00:00.000Z",
-      "end": "2026-12-19T03:59:00.000Z"
+      "start": "2026-12-11T04:00:00.000Z",
+      "end": "2026-12-20T03:59:00.000Z"
     },
-    "eventCount": 76,
-    "generatedAt": "2026-12-10T04:07:50.869Z",
+    "eventCount": 71,
+    "generatedAt": "2026-12-11T04:08:12.902Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
