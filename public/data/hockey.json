@@ -46,21 +46,21 @@
       "allDay": false
     },
     {
-      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
-      "title": "Parkview Education Centre - PE Skate",
-      "start": "2026-12-08T09:45:00.000",
-      "end": "2026-12-08T10:30:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "45897400-061f-4e18-ae13-4e92050178a7",
       "title": "Parkview Education Centre",
       "start": "2026-12-08T09:45:00.000",
       "end": "2026-12-08T10:30:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "b1611399-76b9-49d2-b833-d8162f4e446f",
+      "title": "Parkview Education Centre - PE Skate",
+      "start": "2026-12-08T09:45:00.000",
+      "end": "2026-12-08T10:30:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -167,6 +167,15 @@
       "title": "SSMHA",
       "start": "2026-12-09T16:30:00.000",
       "end": "2026-12-09T21:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "bffda025-626c-4054-9d7c-0e5b5d6d5f17",
+      "title": "PVEC Boys Practice",
+      "start": "2026-12-10T07:00:00.000",
+      "end": "2026-12-10T08:15:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -343,7 +352,7 @@
       "allDay": false
     },
     {
-      "id": "c7172f91-6809-411b-ba4f-f505e04d881f__20261213T110000Z",
+      "id": "1d08de9a-a238-45e4-9e7c-9211ae2537b0",
       "title": "SSMHA",
       "start": "2026-12-13T11:00:00.000",
       "end": "2026-12-13T15:30:00.000",
@@ -361,7 +370,7 @@
       "allDay": false
     },
     {
-      "id": "feb02fa6-2942-44bb-9852-7b7d3fd03183__20261213T175000Z",
+      "id": "a995194f-7c82-497a-929e-24b6add46956",
       "title": "SSMHA",
       "start": "2026-12-13T17:50:00.000",
       "end": "2026-12-13T19:15:00.000",
@@ -559,6 +568,15 @@
       "allDay": false
     },
     {
+      "id": "7907b261-70ba-47ea-8f9e-3053a9ee9707",
+      "title": "Luke Woodworth",
+      "start": "2026-12-18T08:00:00.000",
+      "end": "2026-12-18T08:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "726da48b-3cfa-401a-a025-d0196646a3e0",
       "title": "Bayview Community School",
       "start": "2026-12-18T09:00:00.000",
@@ -730,13 +748,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-10T05:05:33.208Z",
+  "lastUpdated": "2026-12-11T05:05:35.771Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 117,
-    "publicEvents": 81,
-    "generatedAt": "2026-12-10T05:05:33.208Z",
+    "totalEvents": 119,
+    "publicEvents": 83,
+    "generatedAt": "2026-12-11T05:05:35.771Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
