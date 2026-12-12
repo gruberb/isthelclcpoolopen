@@ -55,15 +55,6 @@
       "allDay": false
     },
     {
-      "id": "434edb78-cd3e-44f4-9e6f-8aba6dee359a",
-      "title": "Krystal Anne CLattenburg",
-      "start": "2026-12-13T12:00:00.000",
-      "end": "2026-12-13T13:00:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "b5e2bdba-2af1-41f8-8b61-bca9cc6675b3",
       "title": "Public Swim - No Lanes (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-13T13:00:00.000",
@@ -586,15 +577,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-12T04:07:15.006Z",
+  "lastUpdated": "2026-12-12T17:05:12.809Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-12T04:00:00.000Z",
       "end": "2026-12-21T03:59:00.000Z"
     },
-    "eventCount": 65,
-    "generatedAt": "2026-12-12T04:07:15.006Z",
+    "eventCount": 64,
+    "generatedAt": "2026-12-12T17:05:12.809Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
