@@ -253,19 +253,19 @@
       "allDay": false
     },
     {
-      "id": "391df45b-5d2a-4cf1-b2b1-e2afebe8808f",
-      "title": "SSMHA",
-      "start": "2026-12-11T18:30:00.000",
-      "end": "2026-12-11T19:30:00.000",
+      "id": "b2977bf0-dd37-4dea-b5d4-677327cf649d",
+      "title": "Sticks n' Pucks",
+      "start": "2026-12-11T17:15:00.000",
+      "end": "2026-12-11T18:15:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
     },
     {
-      "id": "3afa88bb-6622-415e-adfb-2468d830a428",
-      "title": "PVEC Girls Hockey",
-      "start": "2026-12-11T19:45:00.000",
-      "end": "2026-12-11T21:15:00.000",
+      "id": "391df45b-5d2a-4cf1-b2b1-e2afebe8808f",
+      "title": "SSMHA",
+      "start": "2026-12-11T18:30:00.000",
+      "end": "2026-12-11T19:30:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -334,7 +334,7 @@
       "allDay": false
     },
     {
-      "id": "a71196d0-7604-48c8-9c4e-5155f04c8140__20261213T074500Z",
+      "id": "a898d216-a083-433a-96d2-733feb039b81",
       "title": "Northfield Capitals",
       "start": "2026-12-13T07:45:00.000",
       "end": "2026-12-13T09:00:00.000",
@@ -379,7 +379,7 @@
       "allDay": false
     },
     {
-      "id": "e6d193ad-6d1c-4609-82a8-3564466a27ec__20261213T193000Z",
+      "id": "d5c0ec34-822e-4f93-9ff4-b969f1f0aad4",
       "title": "Bella Dental Sharks",
       "start": "2026-12-13T19:30:00.000",
       "end": "2026-12-13T20:30:00.000",
@@ -388,7 +388,7 @@
       "allDay": false
     },
     {
-      "id": "10b92976-0f91-418b-bbcb-9baf03bcd5df__20261213T204500Z",
+      "id": "35adcf66-f951-434e-841a-b627969f08ee",
       "title": "Reliable Towing",
       "start": "2026-12-13T20:45:00.000",
       "end": "2026-12-13T21:45:00.000",
@@ -397,7 +397,7 @@
       "allDay": false
     },
     {
-      "id": "08f99991-5f73-4a0a-82f4-041eb97b4a6e__20261213T220000Z",
+      "id": "442b8131-16fb-4069-9293-54bf8ec39b00",
       "title": "South Shore Pickup Hockey",
       "start": "2026-12-13T22:00:00.000",
       "end": "2026-12-13T23:00:00.000",
@@ -748,13 +748,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-11T05:05:35.771Z",
+  "lastUpdated": "2026-12-12T05:04:54.886Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 119,
     "publicEvents": 83,
-    "generatedAt": "2026-12-11T05:05:35.771Z",
+    "generatedAt": "2026-12-12T05:04:54.886Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
