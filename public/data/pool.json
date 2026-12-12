@@ -568,8 +568,8 @@
       "allDay": false
     },
     {
-      "id": "393bc358-4060-4222-9921-21be02aa0900",
-      "title": "Birthday Party ",
+      "id": "b79f1a0d-2ccf-4193-a105-621d622bfc1b",
+      "title": "Birthday Party",
       "start": "2026-12-20T12:00:00.000",
       "end": "2026-12-20T13:00:00.000",
       "backgroundColor": "#00FF00",
@@ -586,7 +586,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-12T22:05:34.608Z",
+  "lastUpdated": "2026-12-12T23:05:05.640Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -594,7 +594,7 @@
       "end": "2026-12-21T03:59:00.000Z"
     },
     "eventCount": 65,
-    "generatedAt": "2026-12-12T22:05:34.608Z",
+    "generatedAt": "2026-12-12T23:05:05.640Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
