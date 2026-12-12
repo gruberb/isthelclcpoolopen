@@ -568,6 +568,15 @@
       "allDay": false
     },
     {
+      "id": "393bc358-4060-4222-9921-21be02aa0900",
+      "title": "Birthday Party ",
+      "start": "2026-12-20T12:00:00.000",
+      "end": "2026-12-20T13:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
       "id": "fb85eab8-efbd-4aac-870a-e9edd8a2f423",
       "title": "MODL Sensory Swim",
       "start": "2026-12-20T17:00:00.000",
@@ -577,15 +586,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-12T17:05:12.809Z",
+  "lastUpdated": "2026-12-12T22:05:34.608Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-12T04:00:00.000Z",
       "end": "2026-12-21T03:59:00.000Z"
     },
-    "eventCount": 64,
-    "generatedAt": "2026-12-12T17:05:12.809Z",
+    "eventCount": 65,
+    "generatedAt": "2026-12-12T22:05:34.608Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
