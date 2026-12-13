@@ -19,6 +19,15 @@
       "allDay": false
     },
     {
+      "id": "78f2a536-4a56-4c81-ae75-5e435448e39c",
+      "title": "Recreational Swim -4 Lanes , Play Pool Open",
+      "start": "2026-12-13T12:00:00.000",
+      "end": "2026-12-13T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "b5e2bdba-2af1-41f8-8b61-bca9cc6675b3",
       "title": "Public Swim - No Lanes (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-13T13:00:00.000",
@@ -550,15 +559,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-13T08:37:39.112Z",
+  "lastUpdated": "2026-12-13T12:40:34.658Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-13T04:00:00.000Z",
       "end": "2026-12-22T03:59:00.000Z"
     },
-    "eventCount": 61,
-    "generatedAt": "2026-12-13T08:37:39.112Z",
+    "eventCount": 62,
+    "generatedAt": "2026-12-13T12:40:34.658Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
