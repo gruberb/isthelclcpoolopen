@@ -1,42 +1,6 @@
 {
   "data": [
     {
-      "id": "30083def-ea73-45ad-bdcd-4cdf215a6ac4",
-      "title": "Members Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-12T09:00:00.000",
-      "end": "2026-12-12T10:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "feedd830-a824-4748-af56-bf6a1d36f153",
-      "title": "Recreational Swim - 3 Lanes and Play Pool Open (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-12T10:00:00.000",
-      "end": "2026-12-12T13:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "9e2d1ff3-a03d-4174-ad6e-9446e56509db",
-      "title": "Public Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-12T13:00:00.000",
-      "end": "2026-12-12T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "fd592127-53f9-4426-bc9c-4b53c9bf8ed0",
-      "title": "MODL / LCLC Women's Only Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-12T16:00:00.000",
-      "end": "2026-12-12T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "2b5420b4-679c-4856-9f5a-575c8b8bb0fe",
       "title": "Member's Swim (Therapy Pool Closed for Maintenance)",
       "start": "2026-12-13T10:00:00.000",
@@ -586,15 +550,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-12T23:05:05.640Z",
+  "lastUpdated": "2026-12-13T04:07:33.550Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-12T04:00:00.000Z",
-      "end": "2026-12-21T03:59:00.000Z"
+      "start": "2026-12-13T04:00:00.000Z",
+      "end": "2026-12-22T03:59:00.000Z"
     },
-    "eventCount": 65,
-    "generatedAt": "2026-12-12T23:05:05.640Z",
+    "eventCount": 61,
+    "generatedAt": "2026-12-13T04:07:33.550Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
