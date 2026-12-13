@@ -602,17 +602,62 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "6f3f4aed-1a9a-40bd-bc7a-15155cf0470b",
+      "title": "Rec Swim - 3 Lanes, Therapy & Play Pool Open",
+      "start": "2026-12-21T11:00:00.000",
+      "end": "2026-12-21T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "7bd9783b-0673-4dbe-b5c5-bccb8701908a",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pool Open",
+      "start": "2026-12-21T12:00:00.000",
+      "end": "2026-12-21T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "bb8b8a58-2990-4dc1-89cb-f1bc6455ea11",
+      "title": "Maintenance - ALL POOLS CLOSED",
+      "start": "2026-12-21T15:00:00.000",
+      "end": "2026-12-21T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "3d41fbd3-216c-4585-9cd7-a6c7d7294314",
+      "title": "Public Swim - All Pools Open",
+      "start": "2026-12-21T16:00:00.000",
+      "end": "2026-12-21T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ad48beed-99b3-42c7-90d2-f0357c01621a",
+      "title": "Lane Swim - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-21T19:00:00.000",
+      "end": "2026-12-21T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-13T16:05:48.634Z",
+  "lastUpdated": "2026-12-13T16:33:55.820Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-13T04:00:00.000Z",
       "end": "2026-12-22T03:59:00.000Z"
     },
-    "eventCount": 67,
-    "generatedAt": "2026-12-13T16:05:48.634Z",
+    "eventCount": 72,
+    "generatedAt": "2026-12-13T16:33:55.820Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
