@@ -1,60 +1,6 @@
 {
   "data": [
     {
-      "id": "2b5420b4-679c-4856-9f5a-575c8b8bb0fe",
-      "title": "Member's Swim (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-13T10:00:00.000",
-      "end": "2026-12-13T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "70d909e3-e822-4052-a108-f1813d841ad2",
-      "title": "Drop-In Water Polo (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-13T11:00:00.000",
-      "end": "2026-12-13T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "78f2a536-4a56-4c81-ae75-5e435448e39c",
-      "title": "Recreational Swim -4 Lanes , Play Pool Open",
-      "start": "2026-12-13T12:00:00.000",
-      "end": "2026-12-13T13:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "b5e2bdba-2af1-41f8-8b61-bca9cc6675b3",
-      "title": "Public Swim - No Lanes (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-13T13:00:00.000",
-      "end": "2026-12-13T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "d7fcda0d-d144-4ac6-ae66-21533b0938e8",
-      "title": "Lane Swim Lap Pool / Parent & Tot Play Pool (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-13T16:00:00.000",
-      "end": "2026-12-13T18:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "a0963411-b21b-42c9-abb0-07f8a336bcb8",
-      "title": "Bridgewater Barracudas (Therapy Pool Closed for Maintenance)",
-      "start": "2026-12-13T18:00:00.000",
-      "end": "2026-12-13T19:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "549aa115-b874-43f4-86f7-ec8b5a73d537__20261214T063000Z",
       "title": "Members Only Swim",
       "start": "2026-12-14T06:30:00.000",
@@ -647,17 +593,89 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "bbdc40ce-6f67-4c00-b4df-ac97dc28a2ae",
+      "title": "Member's Swim",
+      "start": "2026-12-22T06:30:00.000",
+      "end": "2026-12-22T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "1c7ce27f-f0cc-4c09-917f-65423cbbfd3a",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pool Open",
+      "start": "2026-12-22T07:30:00.000",
+      "end": "2026-12-22T10:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "fd2949f9-89ed-496b-acd9-d8c8c2bd8a12",
+      "title": "Rec Swim - 4 Lanes, Therapy & Play Pool Opens",
+      "start": "2026-12-22T11:00:00.000",
+      "end": "2026-12-22T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "cd3403ce-44ae-44b5-a00f-fc834b45b4db",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Therapy & Play Pools Open",
+      "start": "2026-12-22T13:00:00.000",
+      "end": "2026-12-22T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "020fda1f-9bae-488a-aedd-defe257c2152",
+      "title": "Closed for Maintenance - ALL POOLS CLOSED",
+      "start": "2026-12-22T15:00:00.000",
+      "end": "2026-12-22T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "71d73f2e-ca09-4bb7-b02f-2eebe8f45f40",
+      "title": "SSMCA Hold",
+      "start": "2026-12-22T16:15:00.000",
+      "end": "2026-12-22T17:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "844d9604-8faf-4d4b-974e-be527a5f2ab3",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-22T17:15:00.000",
+      "end": "2026-12-22T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "e358dffa-572b-45ca-9d0f-e22fe2c5e50c",
+      "title": "Rec Swim - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-22T19:00:00.000",
+      "end": "2026-12-22T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-13T16:33:55.820Z",
+  "lastUpdated": "2026-12-14T04:08:07.245Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-13T04:00:00.000Z",
-      "end": "2026-12-22T03:59:00.000Z"
+      "start": "2026-12-14T04:00:00.000Z",
+      "end": "2026-12-23T03:59:00.000Z"
     },
-    "eventCount": 72,
-    "generatedAt": "2026-12-13T16:33:55.820Z",
+    "eventCount": 74,
+    "generatedAt": "2026-12-14T04:08:07.245Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
