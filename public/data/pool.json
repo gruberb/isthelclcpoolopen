@@ -316,18 +316,18 @@
       "allDay": false
     },
     {
-      "id": "74678c27-e660-4dd5-bcf2-0ee7bb64ad68__20261217T150000Z",
-      "title": "Closed for Maintenance",
+      "id": "ac4cce4a-5391-4826-ac89-9653300a8092",
+      "title": "Public Swim",
       "start": "2026-12-17T15:00:00.000",
-      "end": "2026-12-17T16:00:00.000",
+      "end": "2026-12-17T17:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
     },
     {
-      "id": "ac4cce4a-5391-4826-ac89-9653300a8092",
-      "title": "Public Swim",
-      "start": "2026-12-17T16:00:00.000",
+      "id": "d5eb1043-bf74-4eb7-aafd-902782066842",
+      "title": "Closed for Maintenance",
+      "start": "2026-12-17T17:00:00.000",
       "end": "2026-12-17T18:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
@@ -712,7 +712,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-14T17:05:45.141Z",
+  "lastUpdated": "2026-12-14T18:07:06.216Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -720,7 +720,7 @@
       "end": "2026-12-23T03:59:00.000Z"
     },
     "eventCount": 79,
-    "generatedAt": "2026-12-14T17:05:45.141Z",
+    "generatedAt": "2026-12-14T18:07:06.216Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
