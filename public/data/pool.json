@@ -244,6 +244,15 @@
       "allDay": false
     },
     {
+      "id": "012f5cc1-4b78-4d72-89ea-fec0a57f5113",
+      "title": "Recreational Swim - 3 Lanes, Play and Therapy Pools open",
+      "start": "2026-12-16T16:00:00.000",
+      "end": "2026-12-16T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "404d3e10-28f3-4cc1-914b-77a02f832b4c__20261216T190000Z",
       "title": "Aquafit - All Other Pools Closed to Public",
       "start": "2026-12-16T19:00:00.000",
@@ -712,15 +721,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-14T18:07:06.216Z",
+  "lastUpdated": "2026-12-14T22:33:55.259Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-14T04:00:00.000Z",
       "end": "2026-12-23T03:59:00.000Z"
     },
-    "eventCount": 79,
-    "generatedAt": "2026-12-14T18:07:06.216Z",
+    "eventCount": 80,
+    "generatedAt": "2026-12-14T22:33:55.259Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
