@@ -550,6 +550,15 @@
       "allDay": false
     },
     {
+      "id": "a5705bc6-3ef7-407a-97e8-a69af92e9ba4",
+      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-21T10:00:00.000",
+      "end": "2026-12-21T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "6f3f4aed-1a9a-40bd-bc7a-15155cf0470b",
       "title": "Rec Swim - 3 Lanes, Therapy & Play Pool Open",
       "start": "2026-12-21T11:00:00.000",
@@ -580,6 +589,24 @@
       "id": "3d41fbd3-216c-4585-9cd7-a6c7d7294314",
       "title": "Public Swim - All Pools Open",
       "start": "2026-12-21T16:00:00.000",
+      "end": "2026-12-21T17:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "0cba78d8-b6b4-4525-82aa-e0ba03f7fbfe",
+      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-21T17:00:00.000",
+      "end": "2026-12-21T17:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ea7f7ce8-f26e-4369-abe6-663dff8fdab1",
+      "title": "Public Swim - All Pools Closed",
+      "start": "2026-12-21T18:00:00.000",
       "end": "2026-12-21T19:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
@@ -613,10 +640,28 @@
       "allDay": false
     },
     {
+      "id": "7862bde8-1269-4bfa-9e16-b3a3e209298e",
+      "title": "Aqua Walking/Jogging - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-22T10:00:00.000",
+      "end": "2026-12-22T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "fd2949f9-89ed-496b-acd9-d8c8c2bd8a12",
       "title": "Rec Swim - 4 Lanes, Therapy & Play Pool Opens",
       "start": "2026-12-22T11:00:00.000",
       "end": "2026-12-22T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "e8809749-4d92-41f0-bcb9-f9395f90d944",
+      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-22T12:05:00.000",
+      "end": "2026-12-22T12:50:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -667,15 +712,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-14T04:08:07.245Z",
+  "lastUpdated": "2026-12-14T17:05:45.141Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-14T04:00:00.000Z",
       "end": "2026-12-23T03:59:00.000Z"
     },
-    "eventCount": 74,
-    "generatedAt": "2026-12-14T04:08:07.245Z",
+    "eventCount": 79,
+    "generatedAt": "2026-12-14T17:05:45.141Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
