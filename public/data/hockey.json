@@ -46,7 +46,16 @@
       "allDay": false
     },
     {
-      "id": "70cbcea9-7879-41ba-8618-62aff066f464__20261215T162500Z",
+      "id": "98050d30-8296-4b55-ab25-298654b512b7",
+      "title": "55+ Shinny",
+      "start": "2026-12-15T13:15:00.000",
+      "end": "2026-12-15T14:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "77ecd0ba-56f7-4aaa-87bc-fb85f0f097a7",
       "title": "SSMHA",
       "start": "2026-12-15T16:25:00.000",
       "end": "2026-12-15T17:15:00.000",
@@ -55,7 +64,7 @@
       "allDay": false
     },
     {
-      "id": "cc859fae-f9a4-4a52-bf86-42f43bcee7a3__20261215T173000Z",
+      "id": "b7638fee-dd91-4356-8abc-afb0e1c4b00d",
       "title": "Western Riptide",
       "start": "2026-12-15T17:30:00.000",
       "end": "2026-12-15T18:30:00.000",
@@ -64,7 +73,7 @@
       "allDay": false
     },
     {
-      "id": "40733ad6-e463-4e01-ae18-ecd585b294f0__20261215T184500Z",
+      "id": "b455df24-2aa8-41ac-880a-47c66f9d0eeb",
       "title": "Western Riptide",
       "start": "2026-12-15T18:45:00.000",
       "end": "2026-12-15T19:45:00.000",
@@ -73,7 +82,7 @@
       "allDay": false
     },
     {
-      "id": "0a706320-8a61-4605-b39e-a1ebde9ed9ae__20261215T200000Z",
+      "id": "66707992-10f9-412a-b93a-9cc879fe91cf",
       "title": "Mustangs Practice",
       "start": "2026-12-15T20:00:00.000",
       "end": "2026-12-15T21:30:00.000",
@@ -82,7 +91,7 @@
       "allDay": false
     },
     {
-      "id": "123420a3-e9b1-437a-9fdc-1a3fc5602c84__20261215T214500Z",
+      "id": "f81320b7-64aa-42b3-aad1-03cd9dedaa18",
       "title": "OCR Hockey",
       "start": "2026-12-15T21:45:00.000",
       "end": "2026-12-15T22:35:00.000",
@@ -91,7 +100,7 @@
       "allDay": false
     },
     {
-      "id": "1a3ab639-16cd-4dd1-a2f1-e1f8c536867f__20261216T070000Z",
+      "id": "6c95c0af-0396-415c-8b1e-1c3fcfb406e6",
       "title": "PVEC Girls Hockey Practice",
       "start": "2026-12-16T07:00:00.000",
       "end": "2026-12-16T08:15:00.000",
@@ -100,7 +109,7 @@
       "allDay": false
     },
     {
-      "id": "2433c765-3ded-4dba-ab4b-44f30583d417__20261216T131500Z",
+      "id": "98818816-07ab-4486-bb7c-45d33e7775f0",
       "title": "Silver Bullets Hockey",
       "start": "2026-12-16T13:15:00.000",
       "end": "2026-12-16T14:15:00.000",
@@ -127,7 +136,7 @@
       "allDay": false
     },
     {
-      "id": "d57cbfc4-1668-4acc-bff9-5339a7de7fac__20261216T214500Z",
+      "id": "2e8b9589-7407-418a-b5ac-9b78dbb852b7",
       "title": "Bridgewater Blues",
       "start": "2026-12-16T21:45:00.000",
       "end": "2026-12-16T22:45:00.000",
@@ -523,13 +532,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-14T05:05:21.345Z",
+  "lastUpdated": "2026-12-15T05:05:34.765Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 94,
-    "publicEvents": 58,
-    "generatedAt": "2026-12-14T05:05:21.345Z",
+    "totalEvents": 95,
+    "publicEvents": 59,
+    "generatedAt": "2026-12-15T05:05:34.765Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
