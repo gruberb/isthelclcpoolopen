@@ -164,7 +164,7 @@
     },
     {
       "id": "d7fb3dde-0833-4e85-aba4-185196dbcdc3",
-      "title": "Busy",
+      "title": "Pool Closed - LCLC Staff Holiday Party",
       "start": "2026-12-17T18:30:00.000",
       "end": "2026-12-17T21:00:00.000",
       "backgroundColor": "#0000FF",
@@ -640,7 +640,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-16T04:05:38.100Z",
+  "lastUpdated": "2026-12-16T21:32:26.086Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -648,7 +648,7 @@
       "end": "2026-12-25T03:59:00.000Z"
     },
     "eventCount": 71,
-    "generatedAt": "2026-12-16T04:05:38.100Z",
+    "generatedAt": "2026-12-16T21:32:26.086Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
