@@ -27,7 +27,7 @@ function Schedule({ days, series, now }) {
     key: day.key,
     label: dayLabel(day.date, now),
     summary: hoursLabel(day.sessions.reduce((sum, s) => sum + (s.end - s.start) / 60000, 0)),
-    segments: day.sessions.map((s) => ({ key: s.key, start: s.start, end: s.end, fill: s.series.fill })),
+    segments: day.sessions.map((s) => ({ key: s.key, title: s.title, start: s.start, end: s.end, fill: s.series.fill })),
   }));
 
   return (

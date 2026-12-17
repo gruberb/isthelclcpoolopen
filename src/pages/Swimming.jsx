@@ -107,7 +107,7 @@ function Schedule({ data, now }) {
       key: day.key,
       label: dayLabel(day.date, now),
       summary: hoursLabel(open.reduce((sum, s) => sum + (s.end - s.start) / 60000, 0)),
-      segments: open.map((s) => ({ key: s.key, start: s.start, end: s.end, fill, striped: s.badge?.stripe })),
+      segments: open.map((s) => ({ key: s.key, title: s.title, start: s.start, end: s.end, fill, striped: s.badge?.stripe })),
     };
   });
 

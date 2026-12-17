@@ -45,7 +45,7 @@ function Schedule({ libraries, now }) {
           label: dayLabel(day.date, now),
           summary: open ? `${clockLabel(hours.open)}–${clockLabel(hours.close)}` : "Closed",
           segments: open
-            ? [{ key: "open", start: atClock(day.date, hours.open), end: atClock(day.date, hours.close), fill: OPEN_FILL }]
+            ? [{ key: "open", title: displayName(library), start: atClock(day.date, hours.open), end: atClock(day.date, hours.close), fill: OPEN_FILL }]
             : [],
         };
       }),
