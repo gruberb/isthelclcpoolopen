@@ -76,7 +76,7 @@
       "id": "f8ad449b-52b7-4de4-894d-c04901db95ec",
       "title": "Public Skate",
       "start": "2026-12-21T09:15:00.000",
-      "end": "2026-12-21T10:30:00.000",
+      "end": "2026-12-21T10:45:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
@@ -91,13 +91,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-17T05:04:13.752Z",
+  "lastUpdated": "2026-12-18T05:03:52.252Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 98,
+    "totalEvents": 97,
     "publicEvents": 10,
-    "generatedAt": "2026-12-17T05:04:13.752Z",
+    "generatedAt": "2026-12-18T05:03:52.252Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
