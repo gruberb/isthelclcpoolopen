@@ -190,6 +190,15 @@
       "allDay": false
     },
     {
+      "id": "58995ef1-9612-49bf-a463-ac313c4b0455",
+      "title": "Recreational Swim",
+      "start": "2026-12-20T18:00:00.000",
+      "end": "2026-12-20T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
       "id": "af68aa35-ea77-498c-aa61-7a7348c1437b",
       "title": "Member's Swim",
       "start": "2026-12-21T06:30:00.000",
@@ -487,15 +496,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-18T04:05:49.023Z",
+  "lastUpdated": "2026-12-18T22:32:58.103Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-18T04:00:00.000Z",
       "end": "2026-12-27T03:59:00.000Z"
     },
-    "eventCount": 54,
-    "generatedAt": "2026-12-18T04:05:49.023Z",
+    "eventCount": 55,
+    "generatedAt": "2026-12-18T22:32:58.103Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
