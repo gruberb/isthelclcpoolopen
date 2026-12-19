@@ -191,7 +191,7 @@
     },
     {
       "id": "6ef393d2-ae67-4956-9fbc-29cd9baa938c",
-      "title": "Rooms 1/2",
+      "title": "Private Renta - Bayview School",
       "start": "2026-12-18T09:00:00.000",
       "end": "2026-12-18T10:30:00.000",
       "backgroundColor": "#0000FF",
@@ -235,7 +235,7 @@
       "allDay": false
     },
     {
-      "id": "df3f006c-ac05-4f7b-b87a-68eecc902748__20261219T094500Z",
+      "id": "9732b693-e64f-44b1-a641-602bda20f2fa",
       "title": "SSMHA",
       "start": "2026-12-19T09:45:00.000",
       "end": "2026-12-19T15:45:00.000",
@@ -244,7 +244,7 @@
       "allDay": false
     },
     {
-      "id": "fc81dc4d-b57c-4fbf-8e6a-e9c89f6b0890__20261219T160000Z",
+      "id": "df8ab124-4c96-4584-aa7e-88023b1cab10",
       "title": "Western Riptide",
       "start": "2026-12-19T16:00:00.000",
       "end": "2026-12-19T17:30:00.000",
@@ -280,7 +280,7 @@
       "allDay": false
     },
     {
-      "id": "a71196d0-7604-48c8-9c4e-5155f04c8140__20261220T074500Z",
+      "id": "88636eae-4734-4138-8fa4-015c9179c309",
       "title": "Northfield Capitals",
       "start": "2026-12-20T07:45:00.000",
       "end": "2026-12-20T09:00:00.000",
@@ -289,7 +289,7 @@
       "allDay": false
     },
     {
-      "id": "b5058ba0-41f4-4cdc-85c7-a5163d62235d__20261220T091500Z",
+      "id": "f9d92656-d53c-44ca-81d3-5874dc0ecedb",
       "title": "Western Riptide",
       "start": "2026-12-20T09:15:00.000",
       "end": "2026-12-20T10:45:00.000",
@@ -325,7 +325,7 @@
       "allDay": false
     },
     {
-      "id": "feb02fa6-2942-44bb-9852-7b7d3fd03183__20261220T175000Z",
+      "id": "f3452676-c21d-4a37-9336-6f5ec430abfe",
       "title": "SSMHA",
       "start": "2026-12-20T17:50:00.000",
       "end": "2026-12-20T19:15:00.000",
@@ -334,7 +334,7 @@
       "allDay": false
     },
     {
-      "id": "e6d193ad-6d1c-4609-82a8-3564466a27ec__20261220T193000Z",
+      "id": "0cdd0d13-f716-498d-bb0f-364e53d23ec3",
       "title": "Bella Dental Sharks",
       "start": "2026-12-20T19:30:00.000",
       "end": "2026-12-20T20:30:00.000",
@@ -343,7 +343,7 @@
       "allDay": false
     },
     {
-      "id": "10b92976-0f91-418b-bbcb-9baf03bcd5df__20261220T204500Z",
+      "id": "9f88c10a-8bef-4c8b-b70f-bbe4a23b7372",
       "title": "Reliable Towing",
       "start": "2026-12-20T20:45:00.000",
       "end": "2026-12-20T21:45:00.000",
@@ -352,7 +352,7 @@
       "allDay": false
     },
     {
-      "id": "08f99991-5f73-4a0a-82f4-041eb97b4a6e__20261220T220000Z",
+      "id": "f8791dd0-f608-4cff-b2c4-496f64586d6e",
       "title": "South Shore Pickup Hockey",
       "start": "2026-12-20T22:00:00.000",
       "end": "2026-12-20T23:00:00.000",
@@ -541,13 +541,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-18T05:03:52.252Z",
+  "lastUpdated": "2026-12-19T05:03:20.061Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 97,
     "publicEvents": 60,
-    "generatedAt": "2026-12-18T05:03:52.252Z",
+    "generatedAt": "2026-12-19T05:03:20.061Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
