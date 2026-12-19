@@ -1,87 +1,6 @@
 {
   "data": [
     {
-      "id": "549aa115-b874-43f4-86f7-ec8b5a73d537__20261218T063000Z",
-      "title": "Members Only Swim",
-      "start": "2026-12-18T06:30:00.000",
-      "end": "2026-12-18T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ef21dd0e-1611-4a22-b445-051c0246d8ca__20261218T073000Z",
-      "title": "Recreation Swim - 4 Lanes, Play & Therapy Open",
-      "start": "2026-12-18T07:30:00.000",
-      "end": "2026-12-18T09:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "d02bc39a-d7aa-482a-8dd7-6d3a5f9ddbeb__20261218T100000Z",
-      "title": "Aquafit - All Other Pools Closed to Public",
-      "start": "2026-12-18T10:00:00.000",
-      "end": "2026-12-18T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ef3e62e5-6bb9-4519-b3a1-ace5377e4f81",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pool Open",
-      "start": "2026-12-18T11:00:00.000",
-      "end": "2026-12-18T11:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7376e628-d04a-43c3-bbdf-31e0847b2de5",
-      "title": "SSRCE Pool Rental - All Pools Closed to the Public",
-      "start": "2026-12-18T11:30:00.000",
-      "end": "2026-12-18T12:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7c55ec40-c10b-468c-90ce-1d480f62054f",
-      "title": "Lane Swim Lap Pool / Parent & Tot Play Pool",
-      "start": "2026-12-18T12:30:00.000",
-      "end": "2026-12-18T14:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4e81c18a-b260-4ed5-a23e-ea6a8b708c75__20261218T140000Z",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-18T14:00:00.000",
-      "end": "2026-12-18T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "c05e09ab-d733-4eea-b44d-379055a53632__20261218T160000Z",
-      "title": "Staff Inservice - All Pools Closed to Public",
-      "start": "2026-12-18T16:00:00.000",
-      "end": "2026-12-18T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f40b5f15-73c1-4f7c-88a2-0ff1b8376a1e__20261218T170000Z",
-      "title": "Public Swim - No Lanes, All Pools Open",
-      "start": "2026-12-18T17:00:00.000",
-      "end": "2026-12-18T20:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "63835fda-d3e3-4c2c-ad23-8394b2e2a615__20261219T090000Z",
       "title": "Members Swim",
       "start": "2026-12-19T09:00:00.000",
@@ -494,17 +413,62 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "fb28e7da-71d8-4c2d-9358-202e24539e64__20261227T100000Z",
+      "title": "Member's Swim",
+      "start": "2026-12-27T10:00:00.000",
+      "end": "2026-12-27T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "831672a8-6b27-4904-a6d1-324ffd900d2d",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-27T11:00:00.000",
+      "end": "2026-12-27T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "8e7e9c7e-b355-47a8-8dcd-2ab2bf3139ed",
+      "title": "Birthday Party Rental Swim",
+      "start": "2026-12-27T12:00:00.000",
+      "end": "2026-12-27T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "f8d0d1c0-f7e3-4540-bf77-184c5b4b2c86",
+      "title": "Public Swim - All Pools Open",
+      "start": "2026-12-27T13:00:00.000",
+      "end": "2026-12-27T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "bf5ee72d-4b51-496d-b76e-653316a78c68",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-27T16:00:00.000",
+      "end": "2026-12-27T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-18T22:32:58.103Z",
+  "lastUpdated": "2026-12-19T04:05:50.863Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-18T04:00:00.000Z",
-      "end": "2026-12-27T03:59:00.000Z"
+      "start": "2026-12-19T04:00:00.000Z",
+      "end": "2026-12-28T03:59:00.000Z"
     },
-    "eventCount": 55,
-    "generatedAt": "2026-12-18T22:32:58.103Z",
+    "eventCount": 51,
+    "generatedAt": "2026-12-19T04:05:50.863Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
