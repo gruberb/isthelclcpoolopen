@@ -182,7 +182,7 @@
     },
     {
       "id": "0cba78d8-b6b4-4525-82aa-e0ba03f7fbfe",
-      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "title": "Aqua Tabata - ALL OTHER POOLS CLOSED",
       "start": "2026-12-21T17:00:00.000",
       "end": "2026-12-21T17:45:00.000",
       "backgroundColor": "#0000FF",
@@ -191,7 +191,7 @@
     },
     {
       "id": "ea7f7ce8-f26e-4369-abe6-663dff8fdab1",
-      "title": "Public Swim - All Pools Closed",
+      "title": "Public Swim - All Pools Open",
       "start": "2026-12-21T18:00:00.000",
       "end": "2026-12-21T19:00:00.000",
       "backgroundColor": "#0000FF",
@@ -460,7 +460,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-19T04:05:50.863Z",
+  "lastUpdated": "2026-12-19T22:32:17.523Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -468,7 +468,7 @@
       "end": "2026-12-28T03:59:00.000Z"
     },
     "eventCount": 51,
-    "generatedAt": "2026-12-19T04:05:50.863Z",
+    "generatedAt": "2026-12-19T22:32:17.523Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
