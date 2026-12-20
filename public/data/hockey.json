@@ -316,6 +316,15 @@
       "allDay": false
     },
     {
+      "id": "35ab5a97-1728-4273-8e94-30cec18a1e82",
+      "title": "U9 Development",
+      "start": "2026-12-20T15:45:00.000",
+      "end": "2026-12-20T16:35:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
       "id": "c89963fe-d775-48c7-b0ca-7bc2fc3625be",
       "title": "South Shore ICE Storm",
       "start": "2026-12-20T16:45:00.000",
@@ -541,13 +550,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-19T05:03:20.061Z",
+  "lastUpdated": "2026-12-20T05:03:38.138Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 97,
-    "publicEvents": 60,
-    "generatedAt": "2026-12-19T05:03:20.061Z",
+    "totalEvents": 98,
+    "publicEvents": 61,
+    "generatedAt": "2026-12-20T05:03:38.138Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
