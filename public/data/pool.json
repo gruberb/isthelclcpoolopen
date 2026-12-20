@@ -1,51 +1,6 @@
 {
   "data": [
     {
-      "id": "63835fda-d3e3-4c2c-ad23-8394b2e2a615__20261219T090000Z",
-      "title": "Members Swim",
-      "start": "2026-12-19T09:00:00.000",
-      "end": "2026-12-19T10:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ab5c01d8-d9eb-43ed-a472-ebda06f7714b__20261219T100000Z",
-      "title": "Recreational Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-19T10:00:00.000",
-      "end": "2026-12-19T12:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7b0813e9-9b24-48a2-a1f9-3de2b5ca4d79__20261219T123000Z",
-      "title": "Lane Swim",
-      "start": "2026-12-19T12:30:00.000",
-      "end": "2026-12-19T14:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "50154d21-a627-432b-960e-4ae1268bc76c__20261219T140000Z",
-      "title": "Public Swim - No Lanes, All Pools Open",
-      "start": "2026-12-19T14:00:00.000",
-      "end": "2026-12-19T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "54ec6738-8ec7-42d7-9a23-c600f912510d__20261219T160000Z",
-      "title": "MODL / LCLC Women's Only Swim",
-      "start": "2026-12-19T16:00:00.000",
-      "end": "2026-12-19T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "fb28e7da-71d8-4c2d-9358-202e24539e64__20261220T100000Z",
       "title": "Member's Swim",
       "start": "2026-12-20T10:00:00.000",
@@ -458,17 +413,89 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "2403e8f5-a4b9-47af-9e35-6a48375a8a94__20261228T063000Z",
+      "title": "Member's Swim",
+      "start": "2026-12-28T06:30:00.000",
+      "end": "2026-12-28T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "4ab977c4-1327-4b43-9aad-9ec2b30d0c03__20261228T073000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-28T07:30:00.000",
+      "end": "2026-12-28T10:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "b591c49d-5cf0-4bc3-9392-87586da57624",
+      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-28T10:00:00.000",
+      "end": "2026-12-28T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d42377f0-bca9-42a4-a91f-551608000021__20261228T110000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-28T11:00:00.000",
+      "end": "2026-12-28T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "1f89c736-4a44-4973-8daf-ef336b35030e",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-28T12:00:00.000",
+      "end": "2026-12-28T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "3123915d-32a5-43e0-a94d-cdd4160afbf1",
+      "title": "Closed for Maintenance - ALL POOLS CLOSED",
+      "start": "2026-12-28T15:00:00.000",
+      "end": "2026-12-28T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d31f3fa7-cb52-4f00-aa17-d996381988f5",
+      "title": "Public Swim - All Pools Open",
+      "start": "2026-12-28T16:00:00.000",
+      "end": "2026-12-28T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ea6f14c2-954d-4d15-90bf-7c85e775a16d",
+      "title": "Lane Swim - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-28T19:00:00.000",
+      "end": "2026-12-28T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-19T22:32:17.523Z",
+  "lastUpdated": "2026-12-20T04:05:39.482Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-19T04:00:00.000Z",
-      "end": "2026-12-28T03:59:00.000Z"
+      "start": "2026-12-20T04:00:00.000Z",
+      "end": "2026-12-29T03:59:00.000Z"
     },
-    "eventCount": 51,
-    "generatedAt": "2026-12-19T22:32:17.523Z",
+    "eventCount": 54,
+    "generatedAt": "2026-12-20T04:05:39.482Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
