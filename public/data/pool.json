@@ -58,24 +58,6 @@
       "id": "3d41fbd3-216c-4585-9cd7-a6c7d7294314",
       "title": "Public Swim - All Pools Open",
       "start": "2026-12-21T16:00:00.000",
-      "end": "2026-12-21T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "0cba78d8-b6b4-4525-82aa-e0ba03f7fbfe",
-      "title": "Aqua Tabata - ALL OTHER POOLS CLOSED",
-      "start": "2026-12-21T17:00:00.000",
-      "end": "2026-12-21T17:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "ea7f7ce8-f26e-4369-abe6-663dff8fdab1",
-      "title": "Public Swim - All Pools Open",
-      "start": "2026-12-21T18:00:00.000",
       "end": "2026-12-21T19:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
@@ -496,15 +478,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-21T04:06:11.996Z",
+  "lastUpdated": "2026-12-21T16:05:20.315Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-21T04:00:00.000Z",
       "end": "2026-12-30T03:59:00.000Z"
     },
-    "eventCount": 55,
-    "generatedAt": "2026-12-21T04:06:11.996Z",
+    "eventCount": 53,
+    "generatedAt": "2026-12-21T16:05:20.315Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
