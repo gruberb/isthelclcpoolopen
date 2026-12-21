@@ -1,87 +1,6 @@
 {
   "data": [
     {
-      "id": "fb28e7da-71d8-4c2d-9358-202e24539e64__20261220T100000Z",
-      "title": "Member's Swim",
-      "start": "2026-12-20T10:00:00.000",
-      "end": "2026-12-20T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "c8421c12-f853-4c9b-90a8-829634b4948f",
-      "title": "Rec Swim - 3 Lanes, Play & Therapy Pool Open",
-      "start": "2026-12-20T11:00:00.000",
-      "end": "2026-12-20T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "85cab259-d2ad-4dc3-9cf5-08fb9e9bb981",
-      "title": "Birthday Party",
-      "start": "2026-12-20T12:00:00.000",
-      "end": "2026-12-20T13:00:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
-      "id": "b79f1a0d-2ccf-4193-a105-621d622bfc1b",
-      "title": "Birthday Party",
-      "start": "2026-12-20T12:00:00.000",
-      "end": "2026-12-20T13:00:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
-      "id": "5b8e7f8c-fece-4ea0-aab0-6f3d7b90a2a0",
-      "title": "Public Swim - All Pools Open",
-      "start": "2026-12-20T13:00:00.000",
-      "end": "2026-12-20T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "a62e87d2-1cd5-4724-9972-605822c50a6a",
-      "title": "Damara Peterson Option 3 Pool Party",
-      "start": "2026-12-20T13:30:00.000",
-      "end": "2026-12-20T14:30:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
-      "id": "e3c969f6-abdc-45c8-a923-767c996542ab",
-      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pool Open",
-      "start": "2026-12-20T16:00:00.000",
-      "end": "2026-12-20T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "fb85eab8-efbd-4aac-870a-e9edd8a2f423",
-      "title": "MODL Sensory Swim",
-      "start": "2026-12-20T17:00:00.000",
-      "end": "2026-12-20T18:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "58995ef1-9612-49bf-a463-ac313c4b0455",
-      "title": "Recreational Swim",
-      "start": "2026-12-20T18:00:00.000",
-      "end": "2026-12-20T19:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "af68aa35-ea77-498c-aa61-7a7348c1437b",
       "title": "Member's Swim",
       "start": "2026-12-21T06:30:00.000",
@@ -494,17 +413,98 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "2403e8f5-a4b9-47af-9e35-6a48375a8a94__20261229T063000Z",
+      "title": "Member's Swim",
+      "start": "2026-12-29T06:30:00.000",
+      "end": "2026-12-29T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "4ab977c4-1327-4b43-9aad-9ec2b30d0c03__20261229T073000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-29T07:30:00.000",
+      "end": "2026-12-29T10:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "952e53bd-c111-4cb4-8349-dd08e453874f",
+      "title": "Aqua Walking/Jogging - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-29T10:00:00.000",
+      "end": "2026-12-29T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d42377f0-bca9-42a4-a91f-551608000021__20261229T110000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-29T11:00:00.000",
+      "end": "2026-12-29T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "02e5d17b-fd8a-4101-a214-cf526fe3f0ec",
+      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "start": "2026-12-29T12:05:00.000",
+      "end": "2026-12-29T12:50:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "14e1efba-2d67-4fae-9353-a92baec513fe",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-29T13:00:00.000",
+      "end": "2026-12-29T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "e1e98020-9305-4868-84f3-761abaa2bd67",
+      "title": "SSMCA Hold",
+      "start": "2026-12-29T15:15:00.000",
+      "end": "2026-12-29T16:15:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "2a3a0ff6-6ead-453d-b1f2-dc7e5665970b",
+      "title": "Public Swim - All Pools Open",
+      "start": "2026-12-29T16:15:00.000",
+      "end": "2026-12-29T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "0aa3e053-8300-49fd-8eb6-c37ae1bcf383",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2026-12-29T19:00:00.000",
+      "end": "2026-12-29T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-20T19:04:00.816Z",
+  "lastUpdated": "2026-12-21T04:06:11.996Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-20T04:00:00.000Z",
-      "end": "2026-12-29T03:59:00.000Z"
+      "start": "2026-12-21T04:00:00.000Z",
+      "end": "2026-12-30T03:59:00.000Z"
     },
     "eventCount": 55,
-    "generatedAt": "2026-12-20T19:04:00.816Z",
+    "generatedAt": "2026-12-21T04:06:11.996Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
