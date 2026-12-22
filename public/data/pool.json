@@ -281,8 +281,17 @@
     },
     {
       "id": "1f89c736-4a44-4973-8daf-ef336b35030e",
-      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-28T12:00:00.000",
+      "title": "Aquafit using Lap Pool. All Other Pools Closed",
+      "start": "2026-12-28T12:05:00.000",
+      "end": "2026-12-28T12:50:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "ceff33a8-2eab-49da-8aa7-1689bdbd7ce4",
+      "title": "Lane Swim Lap Pool, Parent 'n Tot Play Pool. Therapy Pool Open",
+      "start": "2026-12-28T13:00:00.000",
       "end": "2026-12-28T15:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
@@ -487,15 +496,15 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-22T20:32:42.860Z",
+  "lastUpdated": "2026-12-22T21:04:07.871Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
       "start": "2026-12-22T04:00:00.000Z",
       "end": "2026-12-31T03:59:00.000Z"
     },
-    "eventCount": 54,
-    "generatedAt": "2026-12-22T20:32:42.860Z",
+    "eventCount": 55,
+    "generatedAt": "2026-12-22T21:04:07.871Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
