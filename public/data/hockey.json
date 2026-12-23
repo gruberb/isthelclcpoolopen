@@ -73,8 +73,8 @@
       "allDay": false
     },
     {
-      "id": "00c62675-e6ce-4556-ab10-7639a58a4bf0",
-      "title": "Over 55 Shiny",
+      "id": "f7a17d67-869d-4270-9356-58390f9b787b__20261222T131500Z",
+      "title": "55+ Shinny",
       "start": "2026-12-22T13:15:00.000",
       "end": "2026-12-22T14:30:00.000",
       "backgroundColor": "#0000FF",
@@ -82,8 +82,8 @@
       "allDay": false
     },
     {
-      "id": "f7a17d67-869d-4270-9356-58390f9b787b__20261222T131500Z",
-      "title": "55+ Shinny",
+      "id": "00c62675-e6ce-4556-ab10-7639a58a4bf0",
+      "title": "Over 55 Shiny",
       "start": "2026-12-22T13:15:00.000",
       "end": "2026-12-22T14:30:00.000",
       "backgroundColor": "#0000FF",
@@ -235,21 +235,21 @@
       "allDay": false
     },
     {
-      "id": "076f5271-100c-4c1c-9d0a-be97f9ebe2d4",
-      "title": "South Shore Multicultural Association ",
-      "start": "2026-12-29T15:15:00.000",
-      "end": "2026-12-29T16:15:00.000",
-      "backgroundColor": "#00FF00",
-      "textColor": "#000000",
-      "allDay": false
-    },
-    {
       "id": "7ba07adb-8953-4cfa-b0cd-c91fb3ef7a8c",
       "title": "South Shore Multicultural Association",
       "start": "2026-12-29T15:15:00.000",
       "end": "2026-12-29T16:15:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "076f5271-100c-4c1c-9d0a-be97f9ebe2d4",
+      "title": "South Shore Multicultural Association ",
+      "start": "2026-12-29T15:15:00.000",
+      "end": "2026-12-29T16:15:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
       "allDay": false
     },
     {
@@ -505,13 +505,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-22T05:04:07.427Z",
+  "lastUpdated": "2026-12-23T05:04:02.798Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 93,
     "publicEvents": 56,
-    "generatedAt": "2026-12-22T05:04:07.427Z",
+    "generatedAt": "2026-12-23T05:04:02.798Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
