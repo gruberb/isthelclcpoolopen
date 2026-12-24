@@ -1,96 +1,6 @@
 {
   "data": [
     {
-      "id": "8e3d3865-d2ef-4666-9178-f626ebd1a5dc",
-      "title": "Member's Swim",
-      "start": "2026-12-23T06:30:00.000",
-      "end": "2026-12-23T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "bc7a84ea-92f7-41a7-88c5-168fc4aad6da",
-      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-23T07:30:00.000",
-      "end": "2026-12-23T10:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "e2538ebc-eb4b-4885-a039-6b6d6192afbf",
-      "title": "Aquafit - ALL OTHER POOLS CLOSED",
-      "start": "2026-12-23T10:00:00.000",
-      "end": "2026-12-23T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "065c878f-b0bc-4a72-8801-ba7bcf09a97c",
-      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-23T11:00:00.000",
-      "end": "2026-12-23T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "99c2998b-5c97-46da-8899-4bce43bde34e",
-      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-23T12:00:00.000",
-      "end": "2026-12-23T14:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "261dadc1-45ad-4ee1-8bb8-889d2a2629a5",
-      "title": "Senior Swim",
-      "start": "2026-12-23T14:00:00.000",
-      "end": "2026-12-23T15:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "5ec2137e-2146-4084-90c2-03d23f35e790",
-      "title": "Closed for Maintenance - ALL POOLS CLOSED",
-      "start": "2026-12-23T15:00:00.000",
-      "end": "2026-12-23T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "746836d7-b670-4b7c-bbda-d8e8ded2b865",
-      "title": "Public Swim - All Pools Open",
-      "start": "2026-12-23T16:00:00.000",
-      "end": "2026-12-23T19:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "81405e7c-7302-427c-898b-edd03970c50c",
-      "title": "4:00 PM-7:00 PM Subject : Public Swim, All Pools Open",
-      "start": "2026-12-23T19:00:00.000",
-      "end": "2026-12-23T20:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4735d951-fb51-4096-b964-f76f3ce5f2d4",
-      "title": "Member's Swim",
-      "start": "2026-12-23T20:00:00.000",
-      "end": "2026-12-23T21:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "3867e908-0cc3-46cd-a935-2b80a803a1e8",
       "title": "Facility Closed - Christmas Eve",
       "start": "2026-12-24T06:00:00.000",
@@ -485,17 +395,26 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "39f801da-4f36-4e7d-bdef-02cb89ff3e8b",
+      "title": "New Years Day - Facility Closed",
+      "start": "2027-01-01T06:00:00.000",
+      "end": "2027-01-01T22:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-23T18:05:59.671Z",
+  "lastUpdated": "2026-12-24T04:06:08.802Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-23T04:00:00.000Z",
-      "end": "2027-01-01T03:59:00.000Z"
+      "start": "2026-12-24T04:00:00.000Z",
+      "end": "2027-01-02T03:59:00.000Z"
     },
-    "eventCount": 54,
-    "generatedAt": "2026-12-23T18:05:59.671Z",
+    "eventCount": 45,
+    "generatedAt": "2026-12-24T04:06:08.802Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
