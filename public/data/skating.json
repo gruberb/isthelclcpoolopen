@@ -46,7 +46,7 @@
       "allDay": false
     },
     {
-      "id": "cb3b217d-b6a0-4d86-ad60-b343682de17d__20261230T120000Z",
+      "id": "b657bb74-59dd-4952-9252-4c1898e61369",
       "title": "Adult Skate",
       "start": "2026-12-30T12:00:00.000",
       "end": "2026-12-30T13:00:00.000",
@@ -64,13 +64,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-23T05:04:02.798Z",
+  "lastUpdated": "2026-12-24T05:04:12.515Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 93,
+    "totalEvents": 95,
     "publicEvents": 7,
-    "generatedAt": "2026-12-23T05:04:02.798Z",
+    "generatedAt": "2026-12-24T05:04:12.515Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
