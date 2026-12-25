@@ -1,15 +1,6 @@
 {
   "data": [
     {
-      "id": "3867e908-0cc3-46cd-a935-2b80a803a1e8",
-      "title": "Facility Closed - Christmas Eve",
-      "start": "2026-12-24T06:00:00.000",
-      "end": "2026-12-24T22:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "10646a79-9400-49b1-9877-0a38e0df3e3b",
       "title": "Facility Closed - Christmas Day",
       "start": "2026-12-25T06:00:00.000",
@@ -404,17 +395,62 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "7481a468-b653-4568-8669-96d528ce2f50",
+      "title": "Member's Swim",
+      "start": "2027-01-02T09:00:00.000",
+      "end": "2027-01-02T10:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "d2258dbb-f0e3-458b-8285-0e53b515fd09",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-02T10:00:00.000",
+      "end": "2027-01-02T12:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "81fb71b5-cd24-436f-9651-b6124cc79555",
+      "title": "Lane Swim",
+      "start": "2027-01-02T12:30:00.000",
+      "end": "2027-01-02T14:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "e82059b3-9c26-4b68-936d-7e5fadaef419",
+      "title": "Public Swim - All Pools Open",
+      "start": "2027-01-02T14:00:00.000",
+      "end": "2027-01-02T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "54ec6738-8ec7-42d7-9a23-c600f912510d__20270102T160000Z",
+      "title": "MODL / LCLC Women's Only Swim",
+      "start": "2027-01-02T16:00:00.000",
+      "end": "2027-01-02T17:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-24T04:06:08.802Z",
+  "lastUpdated": "2026-12-25T04:06:06.698Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-24T04:00:00.000Z",
-      "end": "2027-01-02T03:59:00.000Z"
+      "start": "2026-12-25T04:00:00.000Z",
+      "end": "2027-01-03T03:59:00.000Z"
     },
-    "eventCount": 45,
-    "generatedAt": "2026-12-24T04:06:08.802Z",
+    "eventCount": 49,
+    "generatedAt": "2026-12-25T04:06:06.698Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
