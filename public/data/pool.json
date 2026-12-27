@@ -1,15 +1,6 @@
 {
   "data": [
     {
-      "id": "c056aaf5-5ba2-4aef-9b84-e64e34d80fbf",
-      "title": "Facility Closed - Boxing Day",
-      "start": "2026-12-26T06:00:00.000",
-      "end": "2026-12-26T22:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "fb28e7da-71d8-4c2d-9358-202e24539e64__20261227T100000Z",
       "title": "Member's Swim",
       "start": "2026-12-27T10:00:00.000",
@@ -485,17 +476,116 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "2403e8f5-a4b9-47af-9e35-6a48375a8a94__20270104T063000Z",
+      "title": "Member's Swim",
+      "start": "2027-01-04T06:30:00.000",
+      "end": "2027-01-04T07:30:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "4bfcb1a0-49fb-4e71-be7e-2b91d145679e__20270104T073000Z",
+      "title": "Rec Swim - 3 Lines, Play & Therapy Pools Open",
+      "start": "2027-01-04T07:30:00.000",
+      "end": "2027-01-04T10:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "f503591a-2cff-4e22-b55b-dc04146766b8__20270104T100000Z",
+      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "start": "2027-01-04T10:00:00.000",
+      "end": "2027-01-04T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "660ea006-b44b-4741-994b-4ed136d1aa3f__20270104T110000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-04T11:00:00.000",
+      "end": "2027-01-04T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "4e586f64-5ce8-4f71-ae2c-35ff4b1ef630__20270104T120500Z",
+      "title": "Aquafit - ALL POOLS CLOSED",
+      "start": "2027-01-04T12:05:00.000",
+      "end": "2027-01-04T12:50:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "c0b44013-63a7-47a2-9f60-fc4459a7675e",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-04T13:00:00.000",
+      "end": "2027-01-04T15:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "85a0ef01-953a-49c2-957f-de84030ef1c0__20270104T150000Z",
+      "title": "Closed for Maintenance - ALL POOLS CLOSED",
+      "start": "2027-01-04T15:00:00.000",
+      "end": "2027-01-04T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "01d8e352-3c97-424b-a55c-5dfcfabe3c53",
+      "title": "Public Swim - ALL POOLS OPEN",
+      "start": "2027-01-04T16:00:00.000",
+      "end": "2027-01-04T18:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "c9dcb0d0-06ab-47f8-9e77-f7b81d703b84__20270104T180000Z",
+      "title": "Special Olympics using Lap Pool - Play & Therapy Pools Open",
+      "start": "2027-01-04T18:00:00.000",
+      "end": "2027-01-04T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "748e11e0-71d7-47e1-8edc-aa67517b7bee__20270104T190000Z",
+      "title": "Bridgewater Barracudas",
+      "start": "2027-01-04T19:00:00.000",
+      "end": "2027-01-04T20:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "a7641040-0e66-4303-ab17-aa13c0065ca7__20270104T200000Z",
+      "title": "Lane Swim - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-04T20:00:00.000",
+      "end": "2027-01-04T21:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-26T04:05:52.885Z",
+  "lastUpdated": "2026-12-27T04:05:47.155Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-26T04:00:00.000Z",
-      "end": "2027-01-04T03:59:00.000Z"
+      "start": "2026-12-27T04:00:00.000Z",
+      "end": "2027-01-05T03:59:00.000Z"
     },
-    "eventCount": 54,
-    "generatedAt": "2026-12-26T04:05:52.885Z",
+    "eventCount": 64,
+    "generatedAt": "2026-12-27T04:05:47.155Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
