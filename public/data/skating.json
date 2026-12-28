@@ -1,24 +1,6 @@
 {
   "data": [
     {
-      "id": "f8ad449b-52b7-4de4-894d-c04901db95ec",
-      "title": "Public Skate",
-      "start": "2026-12-21T09:15:00.000",
-      "end": "2026-12-21T10:45:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "0399421a-3c42-4431-962d-9ee2dcc0889b",
-      "title": "Public Skate",
-      "start": "2026-12-22T09:15:00.000",
-      "end": "2026-12-22T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "bdc56e0d-d738-4bf9-8bb0-9deedca94456",
       "title": "Public Skate",
       "start": "2026-12-28T17:15:00.000",
@@ -62,15 +44,87 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "3ece08e3-ec06-4d7b-b4f1-f3e9458afb50__20270105T103000Z",
+      "title": "Public Skate",
+      "start": "2027-01-05T10:30:00.000",
+      "end": "2027-01-05T11:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "cb3b217d-b6a0-4d86-ad60-b343682de17d__20270105T120000Z",
+      "title": "Adult Skate",
+      "start": "2027-01-05T12:00:00.000",
+      "end": "2027-01-05T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "3ece08e3-ec06-4d7b-b4f1-f3e9458afb50__20270106T103000Z",
+      "title": "Public Skate",
+      "start": "2027-01-06T10:30:00.000",
+      "end": "2027-01-06T11:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "cb3b217d-b6a0-4d86-ad60-b343682de17d__20270106T120000Z",
+      "title": "Adult Skate",
+      "start": "2027-01-06T12:00:00.000",
+      "end": "2027-01-06T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "3ece08e3-ec06-4d7b-b4f1-f3e9458afb50__20270107T103000Z",
+      "title": "Public Skate",
+      "start": "2027-01-07T10:30:00.000",
+      "end": "2027-01-07T11:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "cb3b217d-b6a0-4d86-ad60-b343682de17d__20270107T120000Z",
+      "title": "Adult Skate",
+      "start": "2027-01-07T12:00:00.000",
+      "end": "2027-01-07T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "3ece08e3-ec06-4d7b-b4f1-f3e9458afb50__20270108T103000Z",
+      "title": "Public Skate",
+      "start": "2027-01-08T10:30:00.000",
+      "end": "2027-01-08T11:45:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "cb3b217d-b6a0-4d86-ad60-b343682de17d__20270108T120000Z",
+      "title": "Adult Skate",
+      "start": "2027-01-08T12:00:00.000",
+      "end": "2027-01-08T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-27T05:03:48.179Z",
+  "lastUpdated": "2026-12-28T05:04:19.647Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 95,
-    "publicEvents": 7,
-    "generatedAt": "2026-12-27T05:03:48.179Z",
+    "totalEvents": 108,
+    "publicEvents": 13,
+    "generatedAt": "2026-12-28T05:04:19.647Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
