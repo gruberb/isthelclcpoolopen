@@ -67,14 +67,14 @@
       "id": "6a915d16-172b-4607-ab63-55b091ed619c",
       "title": "Public Swim - All Pools Open",
       "start": "2026-12-30T16:00:00.000",
-      "end": "2026-12-30T19:00:00.000",
+      "end": "2026-12-30T20:00:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
     },
     {
       "id": "844d4e86-8203-4c5e-8311-904f9bacca0c",
-      "title": "Aquafit - ALL OTHER POOLS CLOSED",
+      "title": "Busy",
       "start": "2026-12-30T19:00:00.000",
       "end": "2026-12-30T20:00:00.000",
       "backgroundColor": "#0000FF",
@@ -658,7 +658,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-30T04:06:28.503Z",
+  "lastUpdated": "2026-12-30T13:04:52.170Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -666,7 +666,7 @@
       "end": "2027-01-08T03:59:00.000Z"
     },
     "eventCount": 73,
-    "generatedAt": "2026-12-30T04:06:28.503Z",
+    "generatedAt": "2026-12-30T13:04:52.170Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
