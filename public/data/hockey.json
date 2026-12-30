@@ -37,15 +37,6 @@
       "allDay": false
     },
     {
-      "id": "7ba07adb-8953-4cfa-b0cd-c91fb3ef7a8c",
-      "title": "South Shore Multicultural Association",
-      "start": "2026-12-29T15:15:00.000",
-      "end": "2026-12-29T16:15:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "e8206afd-a2f6-4b26-9326-711e74fffa1b",
       "title": "Adult Sticks n' Pucks (18+)",
       "start": "2026-12-29T16:30:00.000",
@@ -658,13 +649,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-29T05:07:43.752Z",
+  "lastUpdated": "2026-12-30T05:04:08.070Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
-    "totalEvents": 108,
-    "publicEvents": 73,
-    "generatedAt": "2026-12-29T05:07:43.752Z",
+    "totalEvents": 110,
+    "publicEvents": 72,
+    "generatedAt": "2026-12-30T05:04:08.070Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
