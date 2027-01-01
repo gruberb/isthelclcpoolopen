@@ -183,7 +183,7 @@
     {
       "id": "39474b7b-be94-468d-9ab9-71b35c021277",
       "title": "Sticks n' Pucks",
-      "start": "2027-01-02T13:15:00.000",
+      "start": "2027-01-02T13:30:00.000",
       "end": "2027-01-02T14:30:00.000",
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
@@ -262,7 +262,7 @@
       "allDay": false
     },
     {
-      "id": "feb02fa6-2942-44bb-9852-7b7d3fd03183__20270103T175000Z",
+      "id": "000aca4d-d919-485d-ae51-014926ed171c",
       "title": "SSMHA",
       "start": "2027-01-03T17:50:00.000",
       "end": "2027-01-03T19:15:00.000",
@@ -640,13 +640,13 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-31T05:04:01.304Z",
+  "lastUpdated": "2027-01-01T05:03:57.294Z",
   "metadata": {
     "facilityId": "3981fb3b-0cd1-42a3-a538-e6c3f35e50ee",
     "weeksToFetch": 2,
     "totalEvents": 118,
     "publicEvents": 71,
-    "generatedAt": "2026-12-31T05:04:01.304Z",
+    "generatedAt": "2027-01-01T05:03:57.294Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
