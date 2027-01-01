@@ -1,78 +1,6 @@
 {
   "data": [
     {
-      "id": "2403e8f5-a4b9-47af-9e35-6a48375a8a94__20261231T063000Z",
-      "title": "Member's Swim",
-      "start": "2026-12-31T06:30:00.000",
-      "end": "2026-12-31T07:30:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "4ab977c4-1327-4b43-9aad-9ec2b30d0c03__20261231T073000Z",
-      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-31T07:30:00.000",
-      "end": "2026-12-31T10:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "edfaf41a-cf18-4f6a-84b8-8db57e193014",
-      "title": "Aqua Tabata - ALL OTHER POOLS CLOSED",
-      "start": "2026-12-31T10:00:00.000",
-      "end": "2026-12-31T11:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "37175dbc-714c-4ed4-a70d-8ef1ffa8c3b1",
-      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-31T11:00:00.000",
-      "end": "2026-12-31T12:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "cf53f123-b537-4dc2-97a6-c1de7a7e8950",
-      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-31T12:00:00.000",
-      "end": "2026-12-31T13:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "7ba33d3a-e827-4d2c-ac5b-613856d0b0b9",
-      "title": "Public Swim - No Lanes, Play & Therapy Pools Open",
-      "start": "2026-12-31T13:00:00.000",
-      "end": "2026-12-31T16:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "f0deb961-ed02-4d6a-ae96-36b004f85172",
-      "title": "Closed for Maintenance - ALL POOLS CLOSED",
-      "start": "2026-12-31T16:00:00.000",
-      "end": "2026-12-31T17:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
-      "id": "778e295f-cc17-46a6-8e44-9f00e7b6a750",
-      "title": "New Years Eve - Facility open until 5 pm",
-      "start": "2026-12-31T17:00:00.000",
-      "end": "2026-12-31T22:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "39f801da-4f36-4e7d-bdef-02cb89ff3e8b",
       "title": "New Years Day - Facility Closed",
       "start": "2027-01-01T06:00:00.000",
@@ -647,17 +575,62 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "ffa53db3-e80f-442a-8235-adb1f948d01b__20270109T090000Z",
+      "title": "Lessons and Lanes - 2 Lanes & Therapy Pools Open to Adults Only",
+      "start": "2027-01-09T09:00:00.000",
+      "end": "2027-01-09T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "021dd2ec-2aac-476a-b6c9-a8226c9076b6__20270109T120000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-09T12:00:00.000",
+      "end": "2027-01-09T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "341ff027-7f51-4426-9bdf-2ec039a8b0de__20270109T130000Z",
+      "title": "Lane Swim - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-09T13:00:00.000",
+      "end": "2027-01-09T14:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "8da1d07b-e28e-484e-9761-3db9020b89b3__20270109T140000Z",
+      "title": "Public Swim - All Pools Open",
+      "start": "2027-01-09T14:00:00.000",
+      "end": "2027-01-09T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "54ec6738-8ec7-42d7-9a23-c600f912510d__20270109T160000Z",
+      "title": "MODL / LCLC Women's Only Swim",
+      "start": "2027-01-09T16:00:00.000",
+      "end": "2027-01-09T17:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2026-12-31T04:06:13.061Z",
+  "lastUpdated": "2027-01-01T04:05:42.767Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2026-12-31T04:00:00.000Z",
-      "end": "2027-01-09T03:59:00.000Z"
+      "start": "2027-01-01T04:00:00.000Z",
+      "end": "2027-01-10T03:59:00.000Z"
     },
-    "eventCount": 72,
-    "generatedAt": "2026-12-31T04:06:13.061Z",
+    "eventCount": 69,
+    "generatedAt": "2027-01-01T04:05:42.767Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
