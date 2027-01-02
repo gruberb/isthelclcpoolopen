@@ -1,15 +1,6 @@
 {
   "data": [
     {
-      "id": "39f801da-4f36-4e7d-bdef-02cb89ff3e8b",
-      "title": "New Years Day - Facility Closed",
-      "start": "2027-01-01T06:00:00.000",
-      "end": "2027-01-01T22:00:00.000",
-      "backgroundColor": "#0000FF",
-      "textColor": "#FFFFFF",
-      "allDay": false
-    },
-    {
       "id": "7481a468-b653-4568-8669-96d528ce2f50",
       "title": "Member's Swim",
       "start": "2027-01-02T09:00:00.000",
@@ -620,17 +611,89 @@
       "backgroundColor": "#0000FF",
       "textColor": "#FFFFFF",
       "allDay": false
+    },
+    {
+      "id": "73ab28d7-0e89-4203-8d0a-11ec89ae6393",
+      "title": "Member's Swim",
+      "start": "2027-01-10T10:00:00.000",
+      "end": "2027-01-10T11:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "1173856d-f71b-4301-a16c-c06a2c2cee0d__20270110T110000Z",
+      "title": "Rec Swim - 3 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-10T11:00:00.000",
+      "end": "2027-01-10T12:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "375f5e10-830e-4d94-82c7-2a3b5208cbb5",
+      "title": "Held for Lindsay Conrad option 2 pool party",
+      "start": "2027-01-10T12:00:00.000",
+      "end": "2027-01-10T13:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "91e8fb3c-e23f-458a-8cdb-b66bd2a9df29",
+      "title": "Ryah Aloni",
+      "start": "2027-01-10T12:00:00.000",
+      "end": "2027-01-10T13:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "269671ec-4906-4b11-9fd2-ed904f66ba18",
+      "title": "Birthday Party",
+      "start": "2027-01-10T12:00:00.000",
+      "end": "2027-01-10T13:00:00.000",
+      "backgroundColor": "#00FF00",
+      "textColor": "#000000",
+      "allDay": false
+    },
+    {
+      "id": "0b6b171e-878a-4524-ab84-334a95325843__20270110T130000Z",
+      "title": "Public Swim",
+      "start": "2027-01-10T13:00:00.000",
+      "end": "2027-01-10T16:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "2e2c1a6e-6698-4bac-8029-22d6bf7da766__20270110T160000Z",
+      "title": "Lane Swim / Parent & Tot - 4 Lanes, Play & Therapy Pools Open",
+      "start": "2027-01-10T16:00:00.000",
+      "end": "2027-01-10T18:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
+    },
+    {
+      "id": "231afe47-1689-4799-97e1-005b1ff8bb70__20270110T180000Z",
+      "title": "Bridgewater Barracudas",
+      "start": "2027-01-10T18:00:00.000",
+      "end": "2027-01-10T19:00:00.000",
+      "backgroundColor": "#0000FF",
+      "textColor": "#FFFFFF",
+      "allDay": false
     }
   ],
-  "lastUpdated": "2027-01-01T04:05:42.767Z",
+  "lastUpdated": "2027-01-02T04:05:34.713Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
-      "start": "2027-01-01T04:00:00.000Z",
-      "end": "2027-01-10T03:59:00.000Z"
+      "start": "2027-01-02T04:00:00.000Z",
+      "end": "2027-01-11T03:59:00.000Z"
     },
-    "eventCount": 69,
-    "generatedAt": "2027-01-01T04:05:42.767Z",
+    "eventCount": 76,
+    "generatedAt": "2027-01-02T04:05:34.713Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
