@@ -640,8 +640,8 @@
       "allDay": false
     },
     {
-      "id": "91e8fb3c-e23f-458a-8cdb-b66bd2a9df29",
-      "title": "Ryah Aloni",
+      "id": "269671ec-4906-4b11-9fd2-ed904f66ba18",
+      "title": "Birthday Party",
       "start": "2027-01-10T12:00:00.000",
       "end": "2027-01-10T13:00:00.000",
       "backgroundColor": "#00FF00",
@@ -649,8 +649,8 @@
       "allDay": false
     },
     {
-      "id": "269671ec-4906-4b11-9fd2-ed904f66ba18",
-      "title": "Birthday Party",
+      "id": "91e8fb3c-e23f-458a-8cdb-b66bd2a9df29",
+      "title": "Ryah Aloni",
       "start": "2027-01-10T12:00:00.000",
       "end": "2027-01-10T13:00:00.000",
       "backgroundColor": "#00FF00",
@@ -685,7 +685,7 @@
       "allDay": false
     }
   ],
-  "lastUpdated": "2027-01-02T04:05:34.713Z",
+  "lastUpdated": "2027-01-02T04:32:51.534Z",
   "metadata": {
     "facilityId": "3121e68a-d46d-4865-b4ce-fc085f688529",
     "dateRange": {
@@ -693,7 +693,7 @@
       "end": "2027-01-11T03:59:00.000Z"
     },
     "eventCount": 76,
-    "generatedAt": "2027-01-02T04:05:34.713Z",
+    "generatedAt": "2027-01-02T04:32:51.534Z",
     "generatedBy": "GitHub Actions",
     "scraperVersion": "v2"
   }
